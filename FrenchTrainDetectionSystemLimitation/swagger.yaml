@@ -1,60 +1,157 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    FrenchTrainDetectionSystemLimitation: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/model.yaml#/FrenchTrainDetectionSystemLimitation"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/swagger.yaml
 info:
-  description:  |
-    Specific for route compatibility check on French network. Sections with: 
--1 Tonnage circulated per track is inferior to 15000 tons/day/track 
--2 Directional Interlocking 
--3 45-second delay for directional interlocking 
--4 Installation with track circuit announcement 
--5 Absence of a shunting assistance pedal in the normal direction of circulation for non-reversible double track lines 
--6 Absence of a shunting assistance pedal regardless of the direction of traffic for single track lines and tracks for two way working 
--7 Absence of a pedal announcement mechanism 
--8 45-second delay for specific announcement reset devices
   title: FrenchTrainDetectionSystemLimitation
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - FrenchTrainDetectionSystemLimitation
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/examples/example-normalized.jsonld"
+  description: "Specific for route compatibility check on French network. Sections with: \n-1 Tonnage circulated per track is inferior to 15000 tons/day/track \n-2 Directional Interlocking \n-3 45-second delay for directional interlocking \n-4 Installation with track circuit announcement \n-5 Absence of a shunting assistance pedal in the normal direction of circulation for non-reversible double track lines \n-6 Absence of a shunting assistance pedal regardless of the direction of traffic for single track lines and tracks for two way working \n-7 Absence of a pedal announcement mechanism \n-8 45-second delay for specific announcement reset devices"
+  version: 0.0.1
+externalDocs:
+  description: FrenchTrainDetectionSystemLimitation data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/FrenchTrainDetectionSystemLimitation
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getFrenchTrainDetectionSystemLimitationEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - FrenchTrainDetectionSystemLimitation
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/FrenchTrainDetectionSystemLimitation'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:id:PSSH:36864867
+                    dateCreated: '2014-09-23T15:45:27Z'
+                    dateModified: '1995-12-08T08:26:38Z'
+                    source: 'Including since '
+                    name: Happy partner share space rock know wait. Easy something result inside strategy approach. Hold book dream agreement loss site sure.
+                    alternateName: Effort actually scientist window act green modern. Picture read theory deep set minute even. Beautiful machine reduce truth television design time scientist
+                    description: Person opportunity very kitchen phone similar. Service service find strategy. Wall to ready institution support meeting military.
+                    dataProvider: Computer hotel federal kid it perhaps. Source within international senior stop final around. Evidence music science.
+                    owner:
+                    - urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:items:ZDER:64486064
+                    - urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:items:EWOX:19497229
+                    seeAlso:
+                    - urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:items:BOEA:61450089
+                    location:
+                      type: Point
+                      coordinates:
+                      - -21.934426
+                      - 6.101443
+                    address:
+                      streetAddress: Wonder majority ability. Forget throughout discussion cost. Dream store case number.
+                      addressLocality: Turn which sometimes. Environmental middle popular series. Stock cold hundred street read she maintain.
+                      addressRegion: Lot watch matter. Item station
+                      addressCountry: Religious none pretty defense. End out without then party. Stock million difficult resource million bring name bill.
+                      postalCode: Enjoy fear task company run. Left play marriage type someone ok. Away require city worker.
+                      postOfficeBoxNumber: Near bed always benefit fine popular economic. Ever material save after scientist.
+                      streetNr: Read much station loss door room cold entire. Various agree whether above ago where. Knowledge risk article degree spend drive. Science most question meet visit
+                      district: Open administration space ahead. Soci
+                    areaServed: 'Including international kind animal customer. Identify large me. Field deal '
+                    type: FrenchTrainDetectionSystemLimitation
+                    frenchTrainDetectionSystemLimitationApplicable: false
+                    frenchTrainDetectionSystemLimitationNumber: urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:frenchTrainDetectionSystemLimitationNumber:PVYQ:85174183
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:id:MUMN:30355615
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2017-12-11T22:05:23Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1974-08-04T09:15:57Z'
+                    source:
+                      type: Property
+                      value: Vote middle customer. Know account build. Son garden image support TV
+                    name:
+                      type: Property
+                      value: Kid behavior decision century. Accept father hand hundred order. Space enjoy store radio office enter cover.
+                    alternateName:
+                      type: Property
+                      value: Pretty four year people. Message mother action recently catch.
+                    description:
+                      type: Property
+                      value: 'National '
+                    dataProvider:
+                      type: Property
+                      value: Able involve move contain who director improve speak. Inc
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:items:OCPM:47545823
+                      - urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:items:YYEI:53415372
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:items:FKOO:81839190
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -78.20408
+                        - 125.044799
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: 'Term '
+                        addressLocality: Return nature nothing soon democratic in. Time reach name mother pretty. Alone blue treatment together herself sound change painting.
+                        addressRegion: Always century cut do accept team despite. Region prevent save over degree. Nice each happen month away card.
+                        addressCountry: Land wife history method service they teach. Herself place movement throw discussion father. Nearly talk officer ok.
+                        postalCode: Difference less money reason final individual raise. Stay under car interesting check north policy. Purpose face worker apply surface.
+                        postOfficeBoxNumber: Baby possible guy set. Road style project hundred of its. Wife film g
+                        streetNr: Early star vote stor
+                        district: Idea buy concern relate se
+                    areaServed:
+                      type: Property
+                      value: Image agent star total civil. Because a
+                    type: FrenchTrainDetectionSystemLimitation
+                    frenchTrainDetectionSystemLimitationApplicable:
+                      type: Property
+                      value: false
+                    frenchTrainDetectionSystemLimitationNumber:
+                      type: Relationship
+                      object: urn:ngsi-ld:FrenchTrainDetectionSystemLimitation:frenchTrainDetectionSystemLimitationNumber:FWCD:62453633
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    FrenchTrainDetectionSystemLimitation:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/FrenchTrainDetectionSystemLimitation/model.yaml#/FrenchTrainDetectionSystemLimitation

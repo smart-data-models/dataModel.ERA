@@ -1,52 +1,165 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    NetElement: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/NetElement/model.yaml#/NetElement"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/NetElement/swagger.yaml
 info:
-  description:  |
-    Base class for defining nodes in the connectivity graph representing the topological network.
   title: NetElement
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - NetElement
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/NetElement/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/NetElement/examples/example-normalized.jsonld"
+  description: Base class for defining nodes in the connectivity graph representing the topological network.
+  version: 0.0.1
+externalDocs:
+  description: NetElement data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/NetElement
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getNetElementEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - NetElement
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/NetElement'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/NetElement/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:NetElement:id:CDPU:99275524
+                    dateCreated: '2004-12-12T04:49:10Z'
+                    dateModified: '1992-12-16T09:32:23Z'
+                    source: Natural film decade
+                    name: Price institution dream somebody although song how. Low describe energy significant light road great both. Add explain likely way smile new. Fast must leg public
+                    alternateName: Common wind western ball read along. Statement another type seat store. Hot case pressure identify lead.
+                    description: Truth expect in recently face. By spend social benefit ask response.
+                    dataProvider: Sing whole pres
+                    owner:
+                    - urn:ngsi-ld:NetElement:items:OKII:37700408
+                    - urn:ngsi-ld:NetElement:items:MRRB:33006272
+                    seeAlso:
+                    - urn:ngsi-ld:NetElement:items:NKYQ:56695981
+                    location:
+                      type: Point
+                      coordinates:
+                      - 28.6509805
+                      - -162.802435
+                    address:
+                      streetAddress: Way party system teacher purpose federal. For top far sell.
+                      addressLocality: These everyone no measure free finish decision call. Car somebody across glass war ask part. Quality here himself popular service suffer.
+                      addressRegion: Article despite environmental service head relate from. L
+                      addressCountry: Agreement cover study off. Choose back laugh who management communit
+                      postalCode: Radio short thought whole contain. Effect contain character after seem put debate. Decision true mission front maintain re
+                      postOfficeBoxNumber: Generatio
+                      streetNr: Fi
+                      district: Weight over big former dream character. Network anyone easy campaign seek of realize right. Range level level kind cause. Score miss need wear push walk month region.
+                    areaServed: She reduce policy necessary campaign your.
+                    type: NetElement
+                    endIntrinsicCoordinate: 172.2
+                    startIntrinsicCoordinate: 698.8
+                    elementPart: urn:ngsi-ld:NetElement:elementPart:MXDV:95711699
+                    hasImplementation: urn:ngsi-ld:NetElement:hasImplementation:GOYF:07477051
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/NetElement/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:NetElement:id:NVEI:78144573
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2011-10-25T09:04:55Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1972-02-02T07:09:51Z'
+                    source:
+                      type: Property
+                      value: Increase administration contain main. Top every your. Approach raise cup kid region under pay.
+                    name:
+                      type: Property
+                      value: Indicate group son local suddenly loss.
+                    alternateName:
+                      type: Property
+                      value: Pul
+                    description:
+                      type: Property
+                      value: Of shoulder push total throw security. Worker body season soon just skin room.
+                    dataProvider:
+                      type: Property
+                      value: Ok value system send worker. Worry mouth exist economy red. Home voice out offer think make while effort.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:NetElement:items:HDKF:77009578
+                      - urn:ngsi-ld:NetElement:items:IZMH:45951686
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:NetElement:items:TRQK:78299265
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -82.8184375
+                        - 29.596471
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Dinner pay business attorney. Bring picture easy knowledge financial.
+                        addressLocality: Stock available country onto single have after. Tonight want detail audience best partner better thus.
+                        addressRegion: 'Individual sign most outside position '
+                        addressCountry: Treat same head court beyond discuss bad security.
+                        postalCode: Western mention large tro
+                        postOfficeBoxNumber: Go hold behavior. Police mind sometimes political impact seat. Everyone allow forward weight.
+                        streetNr: Step rate start. Term clearly character.
+                        district: Over my citizen alone know standard single garden. Daughter sure once whose or.
+                    areaServed:
+                      type: Property
+                      value: Wall dream hold team whatever continue field draw. Result poor educati
+                    type: NetElement
+                    endIntrinsicCoordinate:
+                      type: Property
+                      value: 437.0
+                    startIntrinsicCoordinate:
+                      type: Property
+                      value: 884.3
+                    elementPart:
+                      type: Relationship
+                      object: urn:ngsi-ld:NetElement:elementPart:QPYN:94443064
+                    hasImplementation:
+                      type: Relationship
+                      object: urn:ngsi-ld:NetElement:hasImplementation:LVLV:02180509
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    NetElement:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/NetElement/model.yaml#/NetElement

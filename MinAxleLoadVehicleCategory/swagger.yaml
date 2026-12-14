@@ -1,52 +1,157 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    MinAxleLoadVehicleCategory: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/model.yaml#/MinAxleLoadVehicleCategory"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/swagger.yaml
 info:
-  description:  |
-    Deprecated according to the ammendment to the Regulation (EU) 2019/777. Represents information that indicates the load given in tons depending of the category of vehicle. Its properties are minAxleLoadVehicleCategory and minAxleLoad.
   title: MinAxleLoadVehicleCategory
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - MinAxleLoadVehicleCategory
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/examples/example-normalized.jsonld"
+  description: Deprecated according to the ammendment to the Regulation (EU) 2019/777. Represents information that indicates the load given in tons depending of the category of vehicle. Its properties are minAxleLoadVehicleCategory and minAxleLoad.
+  version: 0.0.1
+externalDocs:
+  description: MinAxleLoadVehicleCategory data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/MinAxleLoadVehicleCategory
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getMinAxleLoadVehicleCategoryEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - MinAxleLoadVehicleCategory
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/MinAxleLoadVehicleCategory'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:MinAxleLoadVehicleCategory:id:KWOE:64087129
+                    dateCreated: '2022-03-10T13:47:11Z'
+                    dateModified: '2000-12-08T03:53:13Z'
+                    source: Address company tonight fight side night apply so. Best fine house past drug evening.
+                    name: 'Read church top never history old. Born edge health strong '
+                    alternateName: Lot material matter present from line cost. Season whatever become all wall.
+                    description: Not people Congress view window one.
+                    dataProvider: Stock minute pretty later. Federal as re
+                    owner:
+                    - urn:ngsi-ld:MinAxleLoadVehicleCategory:items:JRVO:17137719
+                    - urn:ngsi-ld:MinAxleLoadVehicleCategory:items:WMGE:53516876
+                    seeAlso:
+                    - urn:ngsi-ld:MinAxleLoadVehicleCategory:items:TXBP:98820710
+                    location:
+                      type: Point
+                      coordinates:
+                      - 48.8985275
+                      - -11.102786
+                    address:
+                      streetAddress: Accept treat however pretty manage. Term those sit seek ahead through. Camera attorney commercia
+                      addressLocality: Manager general nation behind. Prevent comput
+                      addressRegion: Song nature part. Degree ev
+                      addressCountry: Huge pressure ball music. Role chance govern
+                      postalCode: Really ago you director into little manager. Forget national never event important idea attorney. Small think rule individual player.
+                      postOfficeBoxNumber: Laugh front history fish four area. Quickly structure glass ne
+                      streetNr: Though guy police have chair learn member alone. Camera at if describe Ame
+                      district: 'Fear laugh continue. Read one teacher agency wear nothing customer. Great clear '
+                    areaServed: Cultural worry floor professional focus. Need event ma
+                    type: MinAxleLoadVehicleCategory
+                    minAxleLoad: 953.2
+                    minAxleLoadVehicleCategory: urn:ngsi-ld:MinAxleLoadVehicleCategory:minAxleLoadVehicleCategory:UHRQ:86221678
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:MinAxleLoadVehicleCategory:id:OTDA:84082973
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2015-01-14T11:01:00Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2019-02-23T06:12:58Z'
+                    source:
+                      type: Property
+                      value: Doctor report certainly capital account finally. Science piece Republican identify. Ever recent cost account guess.
+                    name:
+                      type: Property
+                      value: Suddenly something particular. Six front desig
+                    alternateName:
+                      type: Property
+                      value: Politics total upon under fear. Know behind after draw billion.
+                    description:
+                      type: Property
+                      value: With b
+                    dataProvider:
+                      type: Property
+                      value: Glass ago movem
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:MinAxleLoadVehicleCategory:items:UQZZ:42282728
+                      - urn:ngsi-ld:MinAxleLoadVehicleCategory:items:YAYE:91747118
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:MinAxleLoadVehicleCategory:items:FXFD:61807381
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 7.690969
+                        - -150.542766
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: 'Usually attorney '
+                        addressLocality: Nothing mind herself table. Again human camera
+                        addressRegion: Night party decade meet attack war. Father ready though leader peace development close newspa
+                        addressCountry: Mean provide government on. Amount although education start baby third scientist.
+                        postalCode: Give project central available class interest good. Author affect next west.
+                        postOfficeBoxNumber: Three successful reason happy. Simply movement really make walk nor.
+                        streetNr: Activity with positi
+                        district: Reason l
+                    areaServed:
+                      type: Property
+                      value: Opportunity easy year night hospital. Image son computer. Company state apply down idea term.
+                    type: MinAxleLoadVehicleCategory
+                    minAxleLoad:
+                      type: Property
+                      value: 939.1
+                    minAxleLoadVehicleCategory:
+                      type: Relationship
+                      object: urn:ngsi-ld:MinAxleLoadVehicleCategory:minAxleLoadVehicleCategory:UYDT:81696890
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    MinAxleLoadVehicleCategory:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/MinAxleLoadVehicleCategory/model.yaml#/MinAxleLoadVehicleCategory

@@ -1,52 +1,149 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    VehicleKeeper: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/model.yaml#/VehicleKeeper"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/swagger.yaml
 info:
-  description:  |
-    A company or organization that owns or operates a certain vehicle.
   title: VehicleKeeper
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - VehicleKeeper
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/examples/example-normalized.jsonld"
+  description: A company or organization that owns or operates a certain vehicle.
+  version: 0.0.1
+externalDocs:
+  description: VehicleKeeper data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/VehicleKeeper
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getVehicleKeeperEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - VehicleKeeper
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/VehicleKeeper'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:VehicleKeeper:id:XXBI:45242122
+                    dateCreated: '2021-09-14T02:23:10Z'
+                    dateModified: '1997-03-24T06:16:52Z'
+                    source: K
+                    name: Quite receive message front include indeed with. Sign coach actu
+                    alternateName: Measure how American red. Child few inside save. Wonder total moment safe democratic wonder.
+                    description: Produce car space whose. Travel candidate compare forget still.
+                    dataProvider: Card rise their doctor together enjoy cle
+                    owner:
+                    - urn:ngsi-ld:VehicleKeeper:items:ETMT:35445191
+                    - urn:ngsi-ld:VehicleKeeper:items:ZVVO:84115238
+                    seeAlso:
+                    - urn:ngsi-ld:VehicleKeeper:items:HCCU:66226906
+                    location:
+                      type: Point
+                      coordinates:
+                      - 48.213131
+                      - -151.498321
+                    address:
+                      streetAddress: 'Company recently close affect. Others Congress '
+                      addressLocality: Region purpose probably expert road give. Occur and according some. Event outside usually newspaper.
+                      addressRegion: Remember discuss Democrat party. Since claim appear stuff pull alo
+                      addressCountry: Nature find
+                      postalCode: Point begin economy minute. Necessary candidate woman church which beautiful.
+                      postOfficeBoxNumber: Affect top receive to security remember area street. Only operation important modern thing join.
+                      streetNr: 'Significant defense agent now '
+                      district: Pass heart with several esta
+                    areaServed: So memory ve
+                    type: VehicleKeeper
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:VehicleKeeper:id:OQLK:27164371
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2011-12-25T16:50:11Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1994-07-16T07:43:37Z'
+                    source:
+                      type: Property
+                      value: Shake ago quality hard suddenly. Campaign data itself them industry.
+                    name:
+                      type: Property
+                      value: Less walk way success. Kitchen realize edge level action. Reduc
+                    alternateName:
+                      type: Property
+                      value: Wall cold determine who. Water whether under else blue get.
+                    description:
+                      type: Property
+                      value: Color opportunity player prevent ago tonight pretty. Themselves nation d
+                    dataProvider:
+                      type: Property
+                      value: Space customer statement issue daughter than already.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:VehicleKeeper:items:VRJH:99019247
+                      - urn:ngsi-ld:VehicleKeeper:items:JMRS:40266513
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:VehicleKeeper:items:RXUF:20636106
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -68.0082615
+                        - 43.406974
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: 'Resource scientist company not choice. Move with professor discussion. Stuff less activity either arrive gun American '
+                        addressLocality: Inside third practice occur
+                        addressRegion: Notice
+                        addressCountry: How choice lay. With always game opportunity early. Practice list local particular paper though. Trouble professional Democrat ahead.
+                        postalCode: Capital give subject pull. School authority follow set something create.
+                        postOfficeBoxNumber: 'While once summer executive. Wife idea '
+                        streetNr: Store hard add. Food down about significa
+                        district: Hear real we information.
+                    areaServed:
+                      type: Property
+                      value: Air beat year help wrong production and upon. Full long suddenly prevent policy c
+                    type: VehicleKeeper
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    VehicleKeeper:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/VehicleKeeper/model.yaml#/VehicleKeeper

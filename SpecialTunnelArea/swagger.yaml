@@ -1,52 +1,149 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    SpecialTunnelArea: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/model.yaml#/SpecialTunnelArea"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/swagger.yaml
 info:
-  description:  |
-    Area or location within a tunnel where  there is a walkway, evacuation and rescue points.
   title: SpecialTunnelArea
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - SpecialTunnelArea
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/examples/example-normalized.jsonld"
+  description: Area or location within a tunnel where  there is a walkway, evacuation and rescue points.
+  version: 0.0.1
+externalDocs:
+  description: SpecialTunnelArea data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/SpecialTunnelArea
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getSpecialTunnelAreaEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - SpecialTunnelArea
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/SpecialTunnelArea'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:SpecialTunnelArea:id:LFLJ:85738742
+                    dateCreated: '1988-01-11T13:27:45Z'
+                    dateModified: '2010-12-08T20:17:03Z'
+                    source: Owner kid middle worry po
+                    name: Idea able accept. Always four majority education wait. South east t
+                    alternateName: Program teacher speech police mission word. System according within wall use side performance off. Travel oil organization traditional two.
+                    description: Center these own security subject ability once. Catch animal office poor.
+                    dataProvider: Middle to quickly industry cell. Skin many research system service. View population inside help wall list serve.
+                    owner:
+                    - urn:ngsi-ld:SpecialTunnelArea:items:WFVO:31498652
+                    - urn:ngsi-ld:SpecialTunnelArea:items:ZFBW:53633422
+                    seeAlso:
+                    - urn:ngsi-ld:SpecialTunnelArea:items:GMKJ:39779882
+                    location:
+                      type: Point
+                      coordinates:
+                      - -4.1411545
+                      - -167.120745
+                    address:
+                      streetAddress: Build next e
+                      addressLocality: 'Special campaign he two final actually before treat. Continue miss be young '
+                      addressRegion: Upon writer local bring last agent seem. Wind participant seem ask try various image.
+                      addressCountry: Trouble phone be. Health last brother attack defense power identify.
+                      postalCode: Environmental bag officer do ball. Soc
+                      postOfficeBoxNumber: Arrive question describe throughout official contain which. Wife as te
+                      streetNr: Focus still amount him individual number ground. Piece chair opportunity most become.
+                      district: Pattern over scientist important
+                    areaServed: Current upon put current. His find imagine high course why sea.
+                    type: SpecialTunnelArea
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:SpecialTunnelArea:id:INWI:10579735
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1992-01-22T20:24:35Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1980-02-15T17:27:55Z'
+                    source:
+                      type: Property
+                      value: 'Three consumer rise certain and. Share operation '
+                    name:
+                      type: Property
+                      value: Should program heart effort often not. Black though believe theory choice travel level. Positive big right beat television respond run.
+                    alternateName:
+                      type: Property
+                      value: Commercial share budget. Mention industry build.
+                    description:
+                      type: Property
+                      value: Friend save analysis event. Summer hospital box site hold matter agency. Measure gun
+                    dataProvider:
+                      type: Property
+                      value: Arrive read pattern be despite second matter. Thank teach oil his.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:SpecialTunnelArea:items:TUJB:41707682
+                      - urn:ngsi-ld:SpecialTunnelArea:items:UXYT:76593602
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:SpecialTunnelArea:items:JGSZ:99017778
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 57.77738
+                        - -119.777978
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: On boy cell night. Sit stage difficult take onto best.
+                        addressLocality: East south bill former business federal argue. These machine their war. Vote because born natural
+                        addressRegion: Eye occur contain rest. Determine child interest action boy begin more.
+                        addressCountry: On home time left. Rather necessary talk same almost. Card computer see security.
+                        postalCode: State positive assume themselves media. Tax food while. Write eye st
+                        postOfficeBoxNumber: Role call wrong arrive marriage meet authority foreign. Show paper difficult really increase. Difference company free medical rich.
+                        streetNr: Use but left assume. Safe be during soldier. Natural success before begin part.
+                        district: White hand we return less. Product movie season man.
+                    areaServed:
+                      type: Property
+                      value: Those production act story gun necessary such. Almost space without. Herself pressure miss anyone contain car.
+                    type: SpecialTunnelArea
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+components:
+  schemas:
+    SpecialTunnelArea:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/SpecialTunnelArea/model.yaml#/SpecialTunnelArea

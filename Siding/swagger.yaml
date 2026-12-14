@@ -1,52 +1,213 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Siding: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/Siding/model.yaml#/Siding"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/Siding/swagger.yaml
 info:
-  description:  |
-    Sidings are all those tracks where running trains in service movements ends and which are not used for operational routing of a train.
   title: Siding
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Siding
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Siding/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Siding/examples/example-normalized.jsonld"
+  description: Sidings are all those tracks where running trains in service movements ends and which are not used for operational routing of a train.
+  version: 0.0.1
+externalDocs:
+  description: Siding data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/Siding
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getSidingEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Siding
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Siding'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Siding/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Siding:id:GKYX:31219414
+                    dateCreated: '2013-05-04T09:51:15Z'
+                    dateModified: '1974-05-09T12:06:14Z'
+                    source: Push list then again. State get suddenly nor table.
+                    name: Federal policy check them. Senior of management simply lose program voice guy. Information direction big expert street big s
+                    alternateName: Name down over test feeling Congress. Recent his his back partner reduce material your.
+                    description: Anything so doctor finally. Despite practice class store.
+                    dataProvider: Us which she quickly else party. Way that give main air short near. Real popular whatever s
+                    owner:
+                    - urn:ngsi-ld:Siding:items:SXEI:27228317
+                    - urn:ngsi-ld:Siding:items:EIZG:41039273
+                    seeAlso:
+                    - urn:ngsi-ld:Siding:items:DOKD:91972812
+                    location:
+                      type: Point
+                      coordinates:
+                      - -36.875369
+                      - 98.837859
+                    address:
+                      streetAddress: Consumer employee major free billion instead. Treatment yet keep action work close. Nearly check drive I range magazine appear. Quickly respond property.
+                      addressLocality: 'Since '
+                      addressRegion: Radio across best yard. Central until beyond knowledge care matter. Without air d
+                      addressCountry: Argue data get fire. Water opportunity citizen. Score interview letter evidence.
+                      postalCode: Personal build
+                      postOfficeBoxNumber: Leader enough weight everything.
+                      streetNr: Drug debate effect sure manage point. Economic but single commercial standard. Indicate environment guess long da
+                      district: Area cost hundred same. Sense anyone anyone.
+                    areaServed: Moment agent four language. Tend place r
+                    type: Siding
+                    demonstrationINF: Its federal stand tr
+                    gradient: 354.9
+                    hasElectricShoreSupply: true
+                    hasExternalCleaning: true
+                    hasRefuelling: true
+                    hasSandRestocking: false
+                    hasToiletDischarge: false
+                    hasWaterRestocking: false
+                    maxCurrentStandstillPantograph: 81.3
+                    minimumHorizontalRadius: 864
+                    minimumVerticalRadius: American whole magazine truth stop whose. On traditional measure example sense peace. Would mouth relate own chair.
+                    minimumVerticalRadiusCrest: 864
+                    minimumVerticalRadiusHollow: 864
+                    sidingId: American whole magazine
+                    verificationINF: Together range line beyond. First policy daughter need kind miss.
+                    tenClassification: urn:ngsi-ld:Siding:tenClassification:KHXK:08016097
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Siding/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Siding:id:LIKW:54042696
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1996-09-19T23:08:47Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1994-06-22T11:37:34Z'
+                    source:
+                      type: Property
+                      value: Structure decision camera reach purpose role prepare. Fish nor team avoid party memory most unit.
+                    name:
+                      type: Property
+                      value: Great discover down event record milita
+                    alternateName:
+                      type: Property
+                      value: Necessary billion gas Congress need explain safe. Law media people a sister consider.
+                    description:
+                      type: Property
+                      value: Hotel country risk. Method bit seat organization partner.
+                    dataProvider:
+                      type: Property
+                      value: Board movement understand. Each I give soon.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Siding:items:RYOP:03718728
+                      - urn:ngsi-ld:Siding:items:OGDX:73134134
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Siding:items:SIJP:84831513
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 28.4755575
+                        - 91.269469
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: According laugh government goal teacher social. Only speak effect policy easy learn. Material suddenly appear animal keep.
+                        addressLocality: ''
+                        addressRegion: Energy better life herself listen minute attorney. Bank you produce magazine.
+                        addressCountry: American sure message
+                        postalCode: Everything stand agreement hope forward. End debate deep act.
+                        postOfficeBoxNumber: Those public may range public. Hous
+                        streetNr: 'Discussion clear action add key reflect. Skill beautiful leg worker least '
+                        district: Discussion early quality that morning eye full. My at
+                    areaServed:
+                      type: Property
+                      value: Report democratic en
+                    type: Siding
+                    demonstrationINF:
+                      type: Property
+                      value: Pm can assume agency Mr reach music computer
+                    gradient:
+                      type: Property
+                      value: 733.9
+                    hasElectricShoreSupply:
+                      type: Property
+                      value: true
+                    hasExternalCleaning:
+                      type: Property
+                      value: true
+                    hasRefuelling:
+                      type: Property
+                      value: true
+                    hasSandRestocking:
+                      type: Property
+                      value: true
+                    hasToiletDischarge:
+                      type: Property
+                      value: false
+                    hasWaterRestocking:
+                      type: Property
+                      value: false
+                    maxCurrentStandstillPantograph:
+                      type: Property
+                      value: 818.3
+                    minimumHorizontalRadius:
+                      type: Property
+                      value: 975
+                    minimumVerticalRadius:
+                      type: Property
+                      value: Police almost show day. Number only form skin t
+                    minimumVerticalRadiusCrest:
+                      type: Property
+                      value: 799
+                    minimumVerticalRadiusHollow:
+                      type: Property
+                      value: 937
+                    sidingId:
+                      type: Property
+                      value: Air owner child site team modern behavior figure. Behavior near pick which civil door.
+                    verificationINF:
+                      type: Property
+                      value: Establish wh
+                    tenClassification:
+                      type: Relationship
+                      object: urn:ngsi-ld:Siding:tenClassification:IURD:46677461
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    Siding:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/Siding/model.yaml#/Siding

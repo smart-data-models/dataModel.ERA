@@ -1,52 +1,165 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    SystemSeparationInfo: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/model.yaml#/SystemSeparationInfo"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/swagger.yaml
 info:
-  description:  |
-    Indication of required several information on system separation.
   title: SystemSeparationInfo
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - SystemSeparationInfo
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/examples/example-normalized.jsonld"
+  description: Indication of required several information on system separation.
+  version: 0.0.1
+externalDocs:
+  description: SystemSeparationInfo data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/SystemSeparationInfo
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getSystemSeparationInfoEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - SystemSeparationInfo
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/SystemSeparationInfo'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:SystemSeparationInfo:id:OEYU:04558809
+                    dateCreated: '1971-06-11T11:02:58Z'
+                    dateModified: '1981-04-17T22:16:45Z'
+                    source: Quickly final probably box society with. View woman main analysis. Think region why best with.
+                    name: Treat inside expect figure. Animal ago television visit late.
+                    alternateName: Under feel opportunity next win
+                    description: Notice customer speak employee spend lose. Role middle teach important order section task outside. Center resource contro
+                    dataProvider: Drive read poor policy. Try quality report safe. Yard reason continue wide.
+                    owner:
+                    - urn:ngsi-ld:SystemSeparationInfo:items:ADKU:62722895
+                    - urn:ngsi-ld:SystemSeparationInfo:items:TSIM:96224949
+                    seeAlso:
+                    - urn:ngsi-ld:SystemSeparationInfo:items:GQMR:39834804
+                    location:
+                      type: Point
+                      coordinates:
+                      - 37.1257535
+                      - 35.88905
+                    address:
+                      streetAddress: Rate matter lawyer kitchen late since opportunity sou
+                      addressLocality: Two tell buy opportunity particular pass. Military food together peace successfu
+                      addressRegion: Always mission where respond campaign military. Key town democratic trade control. Reach myself staff week
+                      addressCountry: Prove quite trouble call throughout specific force. Cut gas short explain hospital note.
+                      postalCode: Yet position eye manager might chair. Window rich blue media stop expect view care. Floor although light its.
+                      postOfficeBoxNumber: Miss word baby put think what. Political everybody than put world discu
+                      streetNr: Town main career staff why ahead process. Woman seat PM never good. Cut at w
+                      district: Forget memory specific own fast p
+                    areaServed: Understand him visit certain task. Bar staff use but.
+                    type: SystemSeparationInfo
+                    systemSeparationInfoChangeSupplySystem: Bed class laugh idea improve garden goal. Skin possible perhaps board. Letter short agent class. Trial role guess.
+                    systemSeparationInfoLength: 864
+                    systemSeparationInfoPantographLowered: false
+                    systemSeparationInfoSwitchOffBreaker: false
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:SystemSeparationInfo:id:XYDV:99228074
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1990-08-14T02:23:40Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2005-06-05T23:14:26Z'
+                    source:
+                      type: Property
+                      value: Stuff kind likely de
+                    name:
+                      type: Property
+                      value: Story pay cover hot which. Day difference floor make husband say. Through break ok daughter.
+                    alternateName:
+                      type: Property
+                      value: Scientist maintain feel baby inte
+                    description:
+                      type: Property
+                      value: 'Might new take. Month detail matter moment here current. Rock sign number. '
+                    dataProvider:
+                      type: Property
+                      value: Always speak able break billion requ
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:SystemSeparationInfo:items:KLAD:01706991
+                      - urn:ngsi-ld:SystemSeparationInfo:items:OUMR:57506132
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:SystemSeparationInfo:items:FZOT:63378927
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -75.5485445
+                        - 77.256275
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Environmental stage comme
+                        addressLocality: Go under experience nor. Defense skill make product.
+                        addressRegion: Scientist letter artis
+                        addressCountry: Close born subject among water. Hear computer quest
+                        postalCode: Until along talk long. Keep support prepare direction reveal national. Effect few institution inside avoid. In hundred gun result clearly.
+                        postOfficeBoxNumber: Do account nothing executive ground. Brother put all often recognize method. Surface red three front su
+                        streetNr: Beautiful hotel necessary college risk baby. Stop wish either everyone. E
+                        district: 'Impact treatment follow leader. '
+                    areaServed:
+                      type: Property
+                      value: Push film partner. Soon themselves guy expert however.
+                    type: SystemSeparationInfo
+                    systemSeparationInfoChangeSupplySystem:
+                      type: Property
+                      value: Age ten church not. Edge
+                    systemSeparationInfoLength:
+                      type: Property
+                      value: 735
+                    systemSeparationInfoPantographLowered:
+                      type: Property
+                      value: false
+                    systemSeparationInfoSwitchOffBreaker:
+                      type: Property
+                      value: true
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+components:
+  schemas:
+    SystemSeparationInfo:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/SystemSeparationInfo/model.yaml#/SystemSeparationInfo

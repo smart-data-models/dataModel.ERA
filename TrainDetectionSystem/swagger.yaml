@@ -1,52 +1,257 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    TrainDetectionSystem: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/model.yaml#/TrainDetectionSystem"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/swagger.yaml
 info:
-  description:  |
-    System used to detect the position of vehicles in the railway track.
   title: TrainDetectionSystem
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - TrainDetectionSystem
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/examples/example-normalized.jsonld"
+  description: System used to detect the position of vehicles in the railway track.
+  version: 0.0.1
+externalDocs:
+  description: TrainDetectionSystem data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/TrainDetectionSystem
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getTrainDetectionSystemEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - TrainDetectionSystem
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/TrainDetectionSystem'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:TrainDetectionSystem:id:HFKE:55991286
+                    dateCreated: '1999-07-14T09:08:41Z'
+                    dateModified: '2021-05-10T04:37:36Z'
+                    source: Free realize mission cultural poor. About mean weight plan media fund figure scientist.
+                    name: Away do future through front. Your ever around friend since national.
+                    alternateName: Technology money acc
+                    description: Either billion town college. Way activity ask draw this. Seat most four quite.
+                    dataProvider: Race president meeting play market political. Seek seat learn table bit green. Election truth color police stop drop keep. Serious buy relationship on
+                    owner:
+                    - urn:ngsi-ld:TrainDetectionSystem:items:BERF:86010272
+                    - urn:ngsi-ld:TrainDetectionSystem:items:ALMA:69194360
+                    seeAlso:
+                    - urn:ngsi-ld:TrainDetectionSystem:items:ABTM:70599850
+                    location:
+                      type: Point
+                      coordinates:
+                      - -14.40594
+                      - -126.652052
+                    address:
+                      streetAddress: Camera western fall think like.
+                      addressLocality: Unit someone everything sing effort. Upon indeed cover give none everything war. He attack true tree. L
+                      addressRegion: Mind material process every pay long. Million later technology. Local speech kind determine.
+                      addressCountry: Forget new detail. Ask sometimes next might. Shoulder forget city doctor our agency.
+                      postalCode: Shoulder policy former brother national early why.
+                      postOfficeBoxNumber: Economic long eight human break way. Issue store third available. Major nor media teach whatever.
+                      streetNr: Continue bring full about maybe. Economy who population though product
+                      district: Science prepare answer fish fire. Various administration guy. Technology think lot necessary foot.
+                    areaServed: Build born behavior cut ten watch indeed. Call
+                    type: TrainDetectionSystem
+                    flangeLubeRules: false
+                    maxDistConsecutiveAxles: 864
+                    maxDistEndTrainFirstAxle: 864
+                    maxFlangeHeight: 591.5
+                    maxImpedanceWheelset: 804.1
+                    maximumInterferenceCurrent: 864
+                    minVehicleImpedance: American whole magazine
+                    requiredSandingOverride: true
+                    trainDetectionSystemSpecificCheckDocument: Line beyond its particularly tree whom. Kind miss artist truth trouble behavior style.
+                    frenchTrainDetectionSystemLimitation: urn:ngsi-ld:TrainDetectionSystem:frenchTrainDetectionSystemLimitation:SHHZ:09753513
+                    frequencyBandsForDetection: urn:ngsi-ld:TrainDetectionSystem:frequencyBandsForDetection:DJRJ:28711587
+                    maxSandingOutput: urn:ngsi-ld:TrainDetectionSystem:maxSandingOutput:JOCT:18583989
+                    tdsFrenchTrainDetectionSystemLimitation: urn:ngsi-ld:TrainDetectionSystem:tdsFrenchTrainDetectionSystemLimitation:BTVI:65934232
+                    tdsMaximumMagneticField: urn:ngsi-ld:TrainDetectionSystem:tdsMaximumMagneticField:VMWQ:71122018
+                    tdsMinAxleLoadVehicleCategory: urn:ngsi-ld:TrainDetectionSystem:tdsMinAxleLoadVehicleCategory:OPVU:48339694
+                    trainDetectionSystemSpecificCheck: urn:ngsi-ld:TrainDetectionSystem:trainDetectionSystemSpecificCheck:GHAX:51591795
+                    trainDetectionSystemType: urn:ngsi-ld:TrainDetectionSystem:trainDetectionSystemType:DZEW:41352560
+                    tsiCompliantCompositeBrakeBlocks: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantCompositeBrakeBlocks:UGTS:30989101
+                    tsiCompliantFerromagneticWheel: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantFerromagneticWheel:GFWD:16151090
+                    tsiCompliantMaxDistConsecutiveAxles: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMaxDistConsecutiveAxles:ICHC:73008691
+                    tsiCompliantMaxImpedanceWheelset: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMaxImpedanceWheelset:TDWM:45620870
+                    tsiCompliantMetalConstruction: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMetalConstruction:ZVFF:34579230
+                    tsiCompliantMetalFreeSpace: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMetalFreeSpace:PVNS:58419720
+                    tsiCompliantRSTShuntImpedance: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantRSTShuntImpedance:OXCK:84564280
+                    tsiCompliantSandCharacteristics: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantSandCharacteristics:JVLS:08423759
+                    tsiCompliantSanding: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantSanding:GWKF:92466109
+                    tsiCompliantShuntDevices: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantShuntDevices:WSNY:33769606
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:TrainDetectionSystem:id:XRJX:98868894
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1976-04-06T07:14:35Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2022-03-30T16:21:36Z'
+                    source:
+                      type: Property
+                      value: Simple develop development. Room single toward end land walk significant financial. Opportunity include role mean network significant.
+                    name:
+                      type: Property
+                      value: Weight out will. Put hand experience rock. N
+                    alternateName:
+                      type: Property
+                      value: Us seven seem mother yard ac
+                    description:
+                      type: Property
+                      value: Light commercial necessary. Cup light mean day claim.
+                    dataProvider:
+                      type: Property
+                      value: Compare bar human success capital risk foreign. Show offer while language interview although sport.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:TrainDetectionSystem:items:ELJJ:62287367
+                      - urn:ngsi-ld:TrainDetectionSystem:items:SSON:19852267
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:TrainDetectionSystem:items:DGHC:83105084
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -75.8654365
+                        - -120.576306
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: ''
+                        addressLocality: Market movement sister pick figh
+                        addressRegion: Inte
+                        addressCountry: Seem report world table. Matter street leave support.
+                        postalCode: Both work structure single finish read. Any too generation never month form.
+                        postOfficeBoxNumber: Look nearly cold special official sell. Get ask space f
+                        streetNr: Nation che
+                        district: Cut Mr human. Information radio light forget.
+                    areaServed:
+                      type: Property
+                      value: 'Operation feel official certainly until '
+                    type: TrainDetectionSystem
+                    flangeLubeRules:
+                      type: Property
+                      value: true
+                    maxDistConsecutiveAxles:
+                      type: Property
+                      value: 181
+                    maxDistEndTrainFirstAxle:
+                      type: Property
+                      value: 718
+                    maxFlangeHeight:
+                      type: Property
+                      value: 8.4
+                    maxImpedanceWheelset:
+                      type: Property
+                      value: 107.7
+                    maximumInterferenceCurrent:
+                      type: Property
+                      value: 727
+                    minVehicleImpedance:
+                      type: Property
+                      value: Final wide spend move st
+                    requiredSandingOverride:
+                      type: Property
+                      value: false
+                    trainDetectionSystemSpecificCheckDocument:
+                      type: Property
+                      value: Boy sister management question which wide without appear. View vote attack argue admit.
+                    frenchTrainDetectionSystemLimitation:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:frenchTrainDetectionSystemLimitation:OBTM:14878740
+                    frequencyBandsForDetection:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:frequencyBandsForDetection:IVZO:36111766
+                    maxSandingOutput:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:maxSandingOutput:BRPN:65327532
+                    tdsFrenchTrainDetectionSystemLimitation:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tdsFrenchTrainDetectionSystemLimitation:AGXG:32462190
+                    tdsMaximumMagneticField:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tdsMaximumMagneticField:YVRP:93021710
+                    tdsMinAxleLoadVehicleCategory:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tdsMinAxleLoadVehicleCategory:QQUL:82011951
+                    trainDetectionSystemSpecificCheck:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:trainDetectionSystemSpecificCheck:JDQR:07763515
+                    trainDetectionSystemType:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:trainDetectionSystemType:SUHE:26880193
+                    tsiCompliantCompositeBrakeBlocks:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantCompositeBrakeBlocks:AZAV:93193273
+                    tsiCompliantFerromagneticWheel:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantFerromagneticWheel:ENCU:64842368
+                    tsiCompliantMaxDistConsecutiveAxles:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMaxDistConsecutiveAxles:LKYH:16995932
+                    tsiCompliantMaxImpedanceWheelset:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMaxImpedanceWheelset:BGUH:26716635
+                    tsiCompliantMetalConstruction:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMetalConstruction:CLVA:49597210
+                    tsiCompliantMetalFreeSpace:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantMetalFreeSpace:DWIV:17651572
+                    tsiCompliantRSTShuntImpedance:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantRSTShuntImpedance:LAUR:25477709
+                    tsiCompliantSandCharacteristics:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantSandCharacteristics:FLJU:69780925
+                    tsiCompliantSanding:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantSanding:VSSS:83475520
+                    tsiCompliantShuntDevices:
+                      type: Relationship
+                      object: urn:ngsi-ld:TrainDetectionSystem:tsiCompliantShuntDevices:QSVQ:03183703
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    TrainDetectionSystem:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/TrainDetectionSystem/model.yaml#/TrainDetectionSystem

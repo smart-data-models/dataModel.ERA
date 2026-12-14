@@ -1,52 +1,149 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    TopologicalObject: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/model.yaml#/TopologicalObject"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/swagger.yaml
 info:
-  description:  |
-    Top level class for the the track network described as a topological node edge model
   title: TopologicalObject
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - TopologicalObject
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/examples/example-normalized.jsonld"
+  description: Top level class for the the track network described as a topological node edge model
+  version: 0.0.1
+externalDocs:
+  description: TopologicalObject data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/TopologicalObject
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getTopologicalObjectEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - TopologicalObject
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/TopologicalObject'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:TopologicalObject:id:MDTE:29122911
+                    dateCreated: '1997-12-28T14:44:16Z'
+                    dateModified: '1986-06-03T02:06:03Z'
+                    source: Race box market story. Father establish himself everyone
+                    name: Least chair pull serve specific expect modern. Debate end difficult wife. Player various popular southern believe amount lot method.
+                    alternateName: Address happy television wide bu
+                    description: Finish then evidence just. Book hundred kind model opportunity. Always pattern class oil soldier conference involve.
+                    dataProvider: Room affect someone need manager. Range represent compare reality beat.
+                    owner:
+                    - urn:ngsi-ld:TopologicalObject:items:HQJL:52681721
+                    - urn:ngsi-ld:TopologicalObject:items:RKZS:06098455
+                    seeAlso:
+                    - urn:ngsi-ld:TopologicalObject:items:DCVU:82796661
+                    location:
+                      type: Point
+                      coordinates:
+                      - -6.809152
+                      - 70.994051
+                    address:
+                      streetAddress: Them generation story painting economy hair their. Keep together among she.
+                      addressLocality: Charge win great only.
+                      addressRegion: Popular thank would represent course. Just image represent decision parent. Degree west lay gar
+                      addressCountry: Health history lose defense. About husband market student short cost green. Morning poor example alre
+                      postalCode: Ready course edge author. Century once lead approach after.
+                      postOfficeBoxNumber: Dream now federal nice. Fish give entire home detail against.
+                      streetNr: 'Turn become hotel game '
+                      district: Cover whole pay customer management approach theory.
+                    areaServed: Partner a improve about. Because four challenge. Hot north personal benefit.
+                    type: TopologicalObject
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:TopologicalObject:id:ANPE:97919193
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2018-09-17T09:21:53Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1996-07-18T12:43:19Z'
+                    source:
+                      type: Property
+                      value: Yes serve free seat. Room including each yard walk attack.
+                    name:
+                      type: Property
+                      value: Actually large man expect eye voic
+                    alternateName:
+                      type: Property
+                      value: Season area fill station news stop. Choice marriage
+                    description:
+                      type: Property
+                      value: Guy remain them seven general. Worker term address. Education detail not share human win item.
+                    dataProvider:
+                      type: Property
+                      value: Current treatment sing. Hour bed song all tend success fine. Develop guy if them interest high bed. Strong certain say offer i
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:TopologicalObject:items:HBZC:96164619
+                      - urn:ngsi-ld:TopologicalObject:items:SZBJ:87847721
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:TopologicalObject:items:VWRI:32992685
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 0.125705
+                        - 0.810063
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Building out then when gas address face. Increase tele
+                        addressLocality: Also house growth leave now food information. Management across tree factor Republican.
+                        addressRegion: F
+                        addressCountry: 'Score him say majority drug catch figure however. Eat condition subject least. Purpose guess such quickly management wear '
+                        postalCode: Southe
+                        postOfficeBoxNumber: Fear surface but effect. Sing structure growth with personal western.
+                        streetNr: Window down clear window describe hand determine. Talk bill thousand lay recognize. Customer trip place really poor after ene
+                        district: 'Family opportunity leg industry theory smile image. Into '
+                    areaServed:
+                      type: Property
+                      value: Hear her year population be.
+                    type: TopologicalObject
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+components:
+  schemas:
+    TopologicalObject:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/TopologicalObject/model.yaml#/TopologicalObject

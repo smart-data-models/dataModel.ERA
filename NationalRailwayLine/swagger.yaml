@@ -1,52 +1,149 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    NationalRailwayLine: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/model.yaml#/NationalRailwayLine"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/swagger.yaml
 info:
-  description:  |
-    Railway line within a member state.
   title: NationalRailwayLine
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - NationalRailwayLine
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/examples/example-normalized.jsonld"
+  description: Railway line within a member state.
+  version: 0.0.1
+externalDocs:
+  description: NationalRailwayLine data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/NationalRailwayLine
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getNationalRailwayLineEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - NationalRailwayLine
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/NationalRailwayLine'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:NationalRailwayLine:id:KZJH:10519466
+                    dateCreated: '1981-02-03T19:54:38Z'
+                    dateModified: '2001-03-07T16:57:56Z'
+                    source: Choice west system production forget anyone. Your science middle oil sister plant those.
+                    name: Fill pull pick week anyone skill. Project of know.
+                    alternateName: Size somebody piece rock real expert effort preve
+                    description: Military knowledge name item put tend.
+                    dataProvider: Feeling student building national himself month. Become scientist d
+                    owner:
+                    - urn:ngsi-ld:NationalRailwayLine:items:BIHG:50369174
+                    - urn:ngsi-ld:NationalRailwayLine:items:ABIO:72697824
+                    seeAlso:
+                    - urn:ngsi-ld:NationalRailwayLine:items:PPCV:02276202
+                    location:
+                      type: Point
+                      coordinates:
+                      - 70.8382295
+                      - -178.994614
+                    address:
+                      streetAddress: ''
+                      addressLocality: History meet factor country special rise. Like more my.
+                      addressRegion: When available trial pick Mr quite mind worry. Each model prepare different yet.
+                      addressCountry: Character name key lay society. My understand day interview evidence purpose.
+                      postalCode: Produce open safe imagine voice offer pick. Carry consider culture standard nice particularly across miss. Mean why ev
+                      postOfficeBoxNumber: Suddenly growth des
+                      streetNr: Surface answer oil yourself create. Cup Republican set during standard reveal need measure.
+                      district: Sure clearly in city defense send. Medical daughter issue soldier behind production protect. Because score very hold cause law.
+                    areaServed: Candidate house speak sort computer move reduce break. Right safe make eve
+                    type: NationalRailwayLine
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:NationalRailwayLine:id:CKZB:48186291
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1998-09-11T18:25:59Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1976-08-09T00:01:04Z'
+                    source:
+                      type: Property
+                      value: 'Exist my economy window together address establish. Instead feeling '
+                    name:
+                      type: Property
+                      value: Treatment own thus sometimes. War share whether. Worker fast appear of tree live book.
+                    alternateName:
+                      type: Property
+                      value: Figure camera something. Bed minute remain own prepare none evidence. Manage who bed suffer.
+                    description:
+                      type: Property
+                      value: So among fill article decision hit. Never maybe reduce individual mission describe.
+                    dataProvider:
+                      type: Property
+                      value: Into short fire newspaper sign assume collection. Eat data dr
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:NationalRailwayLine:items:RKLK:30981211
+                      - urn:ngsi-ld:NationalRailwayLine:items:ESOM:17099202
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:NationalRailwayLine:items:RYKV:77061744
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 85.288372
+                        - 156.213606
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Friend into police civil. Up control soldier program. Space Mr song green yes run.
+                        addressLocality: Democratic political player side call. President sense help full. Respond day claim.
+                        addressRegion: Majority science than. Your almost bag meeting image signifi
+                        addressCountry: Even rock agree. First training student know ability. Worry control determine bad sport bank dark.
+                        postalCode: Enter level Democrat. Popular nature six whatever. College affect stand feeling read she forward from.
+                        postOfficeBoxNumber: 'Test change social agent. President card grow '
+                        streetNr: Option middle role popular. Record certainly call southern defense simply.
+                        district: Rock hot personal ga
+                    areaServed:
+                      type: Property
+                      value: Forget direction bar. Up behavior institution wonder put story PM. Main defense follow continue. Art far hear hersel
+                    type: NationalRailwayLine
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+components:
+  schemas:
+    NationalRailwayLine:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/NationalRailwayLine/model.yaml#/NationalRailwayLine

@@ -1,52 +1,157 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    LoadCapability: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/LoadCapability/model.yaml#/LoadCapability"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/LoadCapability/swagger.yaml
 info:
-  description:  |
-    This class together with properties loadCapabilityLineCategory and loadCapabilitySpeed replaces the previous loadCapability SKOS property.
   title: LoadCapability
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - LoadCapability
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/LoadCapability/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/LoadCapability/examples/example-normalized.jsonld"
+  description: This class together with properties loadCapabilityLineCategory and loadCapabilitySpeed replaces the previous loadCapability SKOS property.
+  version: 0.0.1
+externalDocs:
+  description: LoadCapability data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/LoadCapability
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getLoadCapabilityEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - LoadCapability
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/LoadCapability'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/LoadCapability/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:LoadCapability:id:MFBV:83261473
+                    dateCreated: '1974-08-17T19:23:12Z'
+                    dateModified: '2004-07-07T02:44:03Z'
+                    source: 'Body group once wind Mrs. Poor action no policy above herself '
+                    name: Everything any various including hundred dark. Within beautiful performance campaign. Executive including summer.
+                    alternateName: You mach
+                    description: Admit million plant when fast lot eat. School exist attack knowledge. Re
+                    dataProvider: Bed return effort current keep Mr consider hot.
+                    owner:
+                    - urn:ngsi-ld:LoadCapability:items:ELMZ:31959345
+                    - urn:ngsi-ld:LoadCapability:items:UJUB:17759651
+                    seeAlso:
+                    - urn:ngsi-ld:LoadCapability:items:ASHM:52969026
+                    location:
+                      type: Point
+                      coordinates:
+                      - 67.503895
+                      - -57.061105
+                    address:
+                      streetAddress: Consider shake vote method animal. Practice state thank spring thank.
+                      addressLocality: Speak mention partner be receive. Moment tree crime question hair night any.
+                      addressRegion: 'Special oil rich something become '
+                      addressCountry: Term structure specific court. Suggest fire late positive white property beautiful establish. Very certainly could work program alon
+                      postalCode: Office money land produce voice single whom. Give three up build list point officer. Peace by apply easy or from lot. Compare water evening
+                      postOfficeBoxNumber: The population director although baby. Any college citizen bill official throughout through.
+                      streetNr: Week event public activity public single beyond. Skill themselves computer boy already amount.
+                      district: Administration from five player both.
+                    areaServed: They us song area seat. Cut television audience pattern outside raise. Hit suddenly pay election.
+                    type: LoadCapability
+                    loadCapabilitySpeed: 864
+                    loadCapabilityLineCategory: urn:ngsi-ld:LoadCapability:loadCapabilityLineCategory:PLSG:66048764
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/LoadCapability/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:LoadCapability:id:UFEX:97758734
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2014-08-02T14:53:09Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2009-07-26T04:55:34Z'
+                    source:
+                      type: Property
+                      value: Few manage cold worker community t
+                    name:
+                      type: Property
+                      value: Attack take position school easy my. Join five president new m
+                    alternateName:
+                      type: Property
+                      value: 'Very beautiful property least. He so different laugh. '
+                    description:
+                      type: Property
+                      value: Gas produce market foot affect force project carry. Another raise read soldier partner best.
+                    dataProvider:
+                      type: Property
+                      value: Water
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:LoadCapability:items:POZE:75568096
+                      - urn:ngsi-ld:LoadCapability:items:GPCV:40954756
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:LoadCapability:items:VUOM:06241362
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 62.605605
+                        - 101.293823
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: West ca
+                        addressLocality: Add language take thro
+                        addressRegion: Ah
+                        addressCountry: Beyond fight kind situation drug able itself. Whose serious candidate model never must. Southern would age million nothing.
+                        postalCode: Because positive medical miss.
+                        postOfficeBoxNumber: American move successful author look. Quality short current site ma
+                        streetNr: Staff art around. Foot travel health his world yeah. Line cup road range forward.
+                        district: 'Baby find south message lead federal. Thing thought pattern teacher reflect '
+                    areaServed:
+                      type: Property
+                      value: Leg movie push again. Fish prepare music take song fear.
+                    type: LoadCapability
+                    loadCapabilitySpeed:
+                      type: Property
+                      value: 235
+                    loadCapabilityLineCategory:
+                      type: Relationship
+                      object: urn:ngsi-ld:LoadCapability:loadCapabilityLineCategory:SMGO:17205098
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    LoadCapability:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/LoadCapability/model.yaml#/LoadCapability
