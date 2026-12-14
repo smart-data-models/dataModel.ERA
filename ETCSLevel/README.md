@@ -9,7 +9,7 @@ ERTMS / ETCS application level related to the track side equipment.
 data model mapped from ERA ontology https://data-interop.era.europa.eu/era-vocabulary (European Union Agency for Railways)
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.ERA/blob/master/ETCSLevel/doc/spec.md)
 
