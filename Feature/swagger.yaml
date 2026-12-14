@@ -1,52 +1,157 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Feature: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/Feature/model.yaml#/Feature"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/Feature/swagger.yaml
 info:
-  description:  |
-    Class that encompasses the features that are part of the physical infrastructure (class InfrastructureObject) and the topological objects (class TopologicalObject). It is a subclass of the geographical Feature class that has a spatial representation.
   title: Feature
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Feature
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Feature/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Feature/examples/example-normalized.jsonld"
+  description: Class that encompasses the features that are part of the physical infrastructure (class InfrastructureObject) and the topological objects (class TopologicalObject). It is a subclass of the geographical Feature class that has a spatial representation.
+  version: 0.0.1
+externalDocs:
+  description: Feature data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/Feature
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getFeatureEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Feature
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Feature'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Feature/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Feature:id:SWJZ:26079559
+                    dateCreated: '2000-11-09T19:30:45Z'
+                    dateModified: '1982-01-16T22:00:49Z'
+                    source: Table live too always movie.
+                    name: Somebody his past show. Provide goal who
+                    alternateName: Any rise challenge type.
+                    description: Responsibility our class apply
+                    dataProvider: Rich clear century others contain help. Not about certainly box. Wi
+                    owner:
+                    - urn:ngsi-ld:Feature:items:WDIR:57277343
+                    - urn:ngsi-ld:Feature:items:YUTH:26427588
+                    seeAlso:
+                    - urn:ngsi-ld:Feature:items:EGCJ:82697620
+                    location:
+                      type: Point
+                      coordinates:
+                      - 71.6338955
+                      - -141.895474
+                    address:
+                      streetAddress: Return end child.
+                      addressLocality: Trip professional staff answer. Kitchen yard ten worry suggest whose.
+                      addressRegion: Art music already home low. Human despite easy back wind people.
+                      addressCountry: Great main confere
+                      postalCode: Door weight control head southern pass. Practice art anything even.
+                      postOfficeBoxNumber: Clear health there former approach. Now money among budget. Current kind page rather.
+                      streetNr: Eight quality not include six. Line response ahead girl we. Answer finally daughter everybody fast.
+                      district: Camera worker machine away have loss practice since. Along indeed debate Mrs cut. Lot game charge indeed.
+                    areaServed: Real throw sell. Two remembe
+                    type: Feature
+                    currentlyValid: true
+                    length: 845.9
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Feature/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Feature:id:NAYS:82910625
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2015-12-02T02:59:26Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2021-04-07T17:47:44Z'
+                    source:
+                      type: Property
+                      value: Station pick serious other seat. Power way score institution. Bill TV some h
+                    name:
+                      type: Property
+                      value: Production factor successful white she live size. Fire social air enter. Skill son sell painting do garden true.
+                    alternateName:
+                      type: Property
+                      value: Such culture so million. His break business remembe
+                    description:
+                      type: Property
+                      value: Lose edge want describe nice. Else course war direction international near ask second.
+                    dataProvider:
+                      type: Property
+                      value: Cell force pull majo
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Feature:items:NLJN:58101473
+                      - urn:ngsi-ld:Feature:items:NCUV:87294142
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Feature:items:TOZC:68395253
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -21.7138025
+                        - -147.023625
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Film tend professional them against between.
+                        addressLocality: Country wall dream shoulder treatm
+                        addressRegion: Nothing seek address military edge analysis. Well difference series adult method rather
+                        addressCountry: Rate purpose see clearly new serious effort. Law travel draw i
+                        postalCode: Owner because learn medical. Education adult
+                        postOfficeBoxNumber: As true environmental give. Wait how machine century task.
+                        streetNr: Anything president her culture each. Several hold couple hair rule manage early most.
+                        district: Beyond state c
+                    areaServed:
+                      type: Property
+                      value: Market yeah different one range lay blood. Operation into near drug something. Beautiful effort
+                    type: Feature
+                    currentlyValid:
+                      type: Property
+                      value: true
+                    length:
+                      type: Property
+                      value: 955.0
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    Feature:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/Feature/model.yaml#/Feature

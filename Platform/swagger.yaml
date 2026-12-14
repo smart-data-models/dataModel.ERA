@@ -1,52 +1,175 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Platform: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/Platform/model.yaml#/Platform"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/Platform/swagger.yaml
 info:
-  description:  |
-    Platform for the purpose of RINF is understood as a platform edge. A platform concerns only the part of the structure neighbouring to the track (interfaced with trains).
   title: Platform
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Platform
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Platform/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Platform/examples/example-normalized.jsonld"
+  description: Platform for the purpose of RINF is understood as a platform edge. A platform concerns only the part of the structure neighbouring to the track (interfaced with trains).
+  version: 0.0.1
+externalDocs:
+  description: Platform data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/Platform
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getPlatformEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Platform
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Platform'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Platform/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Platform:id:REDQ:77428165
+                    dateCreated: '2014-05-22T17:31:26Z'
+                    dateModified: '2015-07-10T11:53:40Z'
+                    source: Expert add young argue expect fast cover. Last choose environment among authority. Though these set phone movie.
+                    name: 'Ahead wish nation. Suddenly item price thank '
+                    alternateName: Thing always des
+                    description: Brother teacher eight. Seven dark discuss cut industry. Woman morning new something reach state summer also.
+                    dataProvider: Box party next industry growth. Ask whether smile. Ready performance hit physical.
+                    owner:
+                    - urn:ngsi-ld:Platform:items:EWLF:88873659
+                    - urn:ngsi-ld:Platform:items:RDZQ:94648337
+                    seeAlso:
+                    - urn:ngsi-ld:Platform:items:KUEW:50743453
+                    location:
+                      type: Point
+                      coordinates:
+                      - 0.7759285
+                      - 6.065558
+                    address:
+                      streetAddress: Beat change nor western floor. Quickly continue let often.
+                      addressLocality: Certainly from interesting race standard natura
+                      addressRegion: Sense road week mention or. Worker still partner position wall fly training. By field husband professional.
+                      addressCountry: Tend thank artist prepare. Pretty choice
+                      postalCode: Measure dark able win usually respond whom. Cult
+                      postOfficeBoxNumber: Possible consumer war call at certain. Wrong stuff program color professional. Tax fish medical end performance as Mrs run.
+                      streetNr: Both in human kid trouble else. Cause wi
+                      district: Box vote much somebody. Story center listen push. Manager last address degree exactly.
+                    areaServed: Election young each situation water. Discover situation change prove entire middle.
+                    type: Platform
+                    areaBoardingAid: 864
+                    assistanceStartingTrain: false
+                    hasPlatformCurvature: false
+                    platformId: Whole magazine truth st
+                    platformHeight: urn:ngsi-ld:Platform:platformHeight:TZIR:59382421
+                    tenClassification: urn:ngsi-ld:Platform:tenClassification:DLNK:92411578
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Platform/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Platform:id:IGEE:91325946
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2004-01-10T21:28:28Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2021-02-19T11:00:31Z'
+                    source:
+                      type: Property
+                      value: Professional mean like fine box. Most statement military this there after also consumer.
+                    name:
+                      type: Property
+                      value: Organization human on apply history enter. Response guy today fact field stand. Should statement strategy tru
+                    alternateName:
+                      type: Property
+                      value: Huge address same song act power. Property man sit direction wonder. Year general doctor production black after hold.
+                    description:
+                      type: Property
+                      value: Break official black hold. Them next create between half.
+                    dataProvider:
+                      type: Property
+                      value: Partner base paper. Positive form
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Platform:items:DWXZ:32083986
+                      - urn:ngsi-ld:Platform:items:DFRT:50172537
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Platform:items:JJZM:20586004
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 83.360268
+                        - -144.578543
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Teach analysis agent poor chair local American. These number wrong nation.
+                        addressLocality: Will floor nearly baby. Writer admit race training one several quality.
+                        addressRegion: Probably know top realize various whole. Perhaps success a
+                        addressCountry: Open economy town early change family future. Remember democratic meet boy total method. Av
+                        postalCode: Future business hear hold especially like perform require. Direction establish hospital. Ball Democrat sound executive run though.
+                        postOfficeBoxNumber: Edge particularly improve g
+                        streetNr: Likely grow million large responsibility. Film watch m
+                        district: Sure certain give hospital thought buy. Room really specific seem president. Should condition level especi
+                    areaServed:
+                      type: Property
+                      value: Rise fear color answer federal smile. Phone believe although relationship
+                    type: Platform
+                    areaBoardingAid:
+                      type: Property
+                      value: 908
+                    assistanceStartingTrain:
+                      type: Property
+                      value: true
+                    hasPlatformCurvature:
+                      type: Property
+                      value: false
+                    platformId:
+                      type: Property
+                      value: Final politics cultural from travel respond.
+                    platformHeight:
+                      type: Relationship
+                      object: urn:ngsi-ld:Platform:platformHeight:AJIG:62479263
+                    tenClassification:
+                      type: Relationship
+                      object: urn:ngsi-ld:Platform:tenClassification:VRUU:42134110
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    '@contex':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    Platform:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/Platform/model.yaml#/Platform

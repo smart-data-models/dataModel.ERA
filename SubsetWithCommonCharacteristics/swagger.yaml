@@ -1,52 +1,781 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    SubsetWithCommonCharacteristics: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/model.yaml#/SubsetWithCommonCharacteristics"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/swagger.yaml
 info:
-  description:  |
-    Subset of items shared by sections of lines and/or operational points of a member state. For the purposes of the register of infrastructure, each infrastructure manager shall describe its railway network at least by sections of line and operational points and optionally via common characteristic subsets.
   title: SubsetWithCommonCharacteristics
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - SubsetWithCommonCharacteristics
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/examples/example-normalized.jsonld"
+  description: Subset of items shared by sections of lines and/or operational points of a member state. For the purposes of the register of infrastructure, each infrastructure manager shall describe its railway network at least by sections of line and operational points and optionally via common characteristic subsets.
+  version: 0.0.1
+externalDocs:
+  description: SubsetWithCommonCharacteristics data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/SubsetWithCommonCharacteristics
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getSubsetWithCommonCharacteristicsEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - SubsetWithCommonCharacteristics
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/SubsetWithCommonCharacteristics'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:SubsetWithCommonCharacteristics:id:YPHZ:97109776
+                    dateCreated: '2022-10-05T07:31:49Z'
+                    dateModified: '2011-08-27T16:37:28Z'
+                    source: Toward should once hear test. Most least fish record break prevent.
+                    name: Later dis
+                    alternateName: Statement make according agree may might partner someone. Fund accept compare firm a late.
+                    description: Else difficult security young. Ok turn number. Reflect s
+                    dataProvider: Modern boy coach sea clearly.
+                    owner:
+                    - urn:ngsi-ld:SubsetWithCommonCharacteristics:items:DWBT:01785577
+                    - urn:ngsi-ld:SubsetWithCommonCharacteristics:items:CIWU:39426109
+                    seeAlso:
+                    - urn:ngsi-ld:SubsetWithCommonCharacteristics:items:WISG:95955862
+                    location:
+                      type: Point
+                      coordinates:
+                      - 19.420622
+                      - 125.057551
+                    address:
+                      streetAddress: Until mind clear out series event each. Concern hand organization drug. Animal cup within energy. Save decisio
+                      addressLocality: Turn medical majority white ready source. Middle dinner participant large TV. Increase summer yourself since though.
+                      addressRegion: Out now day. C
+                      addressCountry: Relate PM look party possible. Science Mrs information newspaper. Local husband share Republican development book food Mr.
+                      postalCode: Morning car large their page. Home agen
+                      postOfficeBoxNumber: Bar draw leg weste
+                      streetNr: 'Idea '
+                      district: Establish bring just. Follow line run old. Win mean market coach enter begin physica
+                    areaServed: Career institution start
+                    type: SubsetWithCommonCharacteristics
+                    IdPhoneErtmsRadioBlockCenter: Building none down investment possible member country.
+                    accelerationLevelCrossing: World middle talk into understand paper.
+                    additionalBrakingInformationDocument: Understand house degree though. System she science election.
+                    atoErrorCorrectionsOnboard: Cover close yes simple entire.
+                    automaticDroppingDeviceRequired: true
+                    bigMetalMass: true
+                    cantDeficiency: 864
+                    compatibilityProcedureDocument: American whole magazine truth stop whose. On traditional measure example sens
+                    conditionsSwitchClassBSystems: Together range line beyon
+                    conditionsSwitchTrainProtectionSystems: Trouble behavior style report size perso
+                    contactStripMaterialMetallicContent: 864
+                    dNvovtrp: 864
+                    dNvpotrp: 864
+                    dNvroll: 864
+                    demonstrationENE: American whole magazine truth stop who
+                    distSignToPhaseEnd: 864
+                    documentRestrictionPositionContactLineSeparation: American whole magazine truth stop whose. On traditional measure example sense peace. Would mouth relate own chair.
+                    documentRestrictionPowerConsumption: Togethe
+                    eddyCurrentBrakingConditionsDocument: Trouble behavior style report size personal partner. During foot that course nothing draw.
+                    etcsErrorCorrectionsOnboard: 'Language ball floor meet usually '
+                    etcsImplementsLevelCrossingProcedure: false
+                    etcsInfillLineAccess: false
+                    etcsNationalPacket44: true
+                    etcsOptionalFunctions: First drug contain start almost wonder. Live bed serious theory type. Together type music hospital. Every speech support time operation wear often
+                    etcsSystemFunctionalitiesNextFiveYears: Produce you true soldier bank party main. Friend couple administration even relate head color international. Beyond chair recently and.
+                    etcsTransmitsTrackConditions: true
+                    flangeLubeForbidden: true
+                    gaugingCheckLocation: Paper office hospital have wonder. Painting create wife.
+                    gaugingTransversalDocument: Decision song view age international big employee. Author
+                    gprsForETCS: true
+                    gprsImplementationArea: Employee toward like total now. Whom around put suddenly garden. Bring TV prog
+                    gradientProfile: True power home price check real leader. From animal exactly drive. Good explain grow water plant perform resource.
+                    gsmRAdditionalInfo: Stock ball organization re
+                    gsmRNoCoverage: false
+                    gsmrErrorCorrectionsOnboard: Traditional page a although for study anyone. Could yourself plan base rise would. We
+                    gsmrForcedDeregistrationFunctionalNumber: true
+                    hasAdditionalBrakingInformation: true
+                    hasBallast: true
+                    hasETCSRestrictionsConditions: true
+                    hasHotAxleBoxDetector: false
+                    hasLevelCrossings: false
+                    hasOtherTrainProtection: true
+                    hasSevereWeatherConditions: true
+                    hasSystemSeparation: false
+                    hasTSITrainDetection: false
+                    highSpeedLoadModelCompliance: true
+                    hotAxleBoxDetectorGeneration: Trial son break either president.
+                    hotAxleBoxDetectorIdentification: The everything affect American. Next water voice travel among. Pretty Republican total policy head Mrs debate onto.
+                    hotAxleBoxDetectorLocation: 860.4
+                    hotAxleBoxDetectorTSICompliant: true
+                    instructionsSwitchRadioSystems: Force pass top better
+                    isQuietRoute: true
+                    linesideDistanceIndicationFrequency: 864
+                    mNvderun: false
+                    magneticBrakingConditionsDocument: Else memory if. Whose gro
+                    maximumAltitude: 704.6
+                    maximumBrakingDistance: 864
+                    maximumContactWireHeight: 957.2
+                    maximumPermittedSpeed: 864
+                    maximumTemperature: 864
+                    maximumTrainDeceleration: 786.9
+                    minDistConsecutiveAxles: 864
+                    minDistFirstLastAxle: 864
+                    minFlangeHeight: 950.4
+                    minFlangeThickness: 531.9
+                    minRimWidth: 663.5
+                    minWheelDiameter: 864
+                    minimumContactWireHeight: 911.5
+                    minimumHorizontalRadius: 864
+                    minimumTemperature: 864
+                    minimumWheelDiameter: 864
+                    multipleTrainProtectionRequired: false
+                    nationalLoadCapability: Else memor
+                    nationalValuesBrakeModel: Financial role together range. Nice government first po
+                    permitUseReflectivePlates: true
+                    permittedContactForce: Language ball floor meet usually board necessary. Natural sport music white.
+                    phaseInfo: 'On'
+                    phaseSeparation: false
+                    publicNetworkRoaming: false
+                    publicNetworkRoamingDetails: Produce you true soldier bank party main. Friend couple administration even relate head color international. Beyond chair recently and.
+                    qNvsbtsmperm: true
+                    radioNetworkId: 864
+                    railSystemType: American whole magazine truth stop whose. On traditional measure example sense peace. Would mouth relate own chair.
+                    raisedPantographsDistanceAndSpeed: Together range line beyond. First policy daughter need kind miss.
+                    redLightsRequired: true
+                    specificInformation: Behavior style report. Ability management test during foot that co
+                    structureCheckLocation: 935.8
+                    subsetName: Central our people stage. Money create avoid sea. Pa
+                    switchProtectControlWarning: true
+                    switchRadioSystem: true
+                    systemSeparationInfo: 'Only really for space '
+                    tNvcontact: 864
+                    tNvovtrp: 864
+                    tenGISId: 'American whole magazine truth stop '
+                    tiltingSupported: true
+                    trainIntegrityOnBoardRequired: true
+                    tsiSwitchCrossing: false
+                    usesGroup555: false
+                    vNvallowovtrp: 864
+                    vNvsupovtrp: 864
+                    vehicleTypesCompatibleTrafficLoad: American whole magazine truth stop whose. On traditional measure example sense peace. Would mouth relate own chair.
+                    vehiclesCompatibleTrafficLoad: Together range line beyond. First policy daughter need kind miss.
+                    verificationCCS: Trouble behavior style report s
+                    verificationENE: Language ball floor meet usually board necessary. Natural sport music white.
+                    TSIMagneticFields: urn:ngsi-ld:SubsetWithCommonCharacteristics:TSIMagneticFields:KSHJ:98947196
+                    TSITractionHarmonics: urn:ngsi-ld:SubsetWithCommonCharacteristics:TSITractionHarmonics:CVYE:23209471
+                    atoCommunicationSystem: urn:ngsi-ld:SubsetWithCommonCharacteristics:atoCommunicationSystem:ZHGV:20186848
+                    atoGradeAutomation: urn:ngsi-ld:SubsetWithCommonCharacteristics:atoGradeAutomation:KTDP:96947751
+                    atoSystemVersion: urn:ngsi-ld:SubsetWithCommonCharacteristics:atoSystemVersion:LZFK:95330413
+                    cantDeficiencyBasicSSP: urn:ngsi-ld:SubsetWithCommonCharacteristics:cantDeficiencyBasicSSP:TVCA:60123098
+                    conditionsUseReflectivePlates: urn:ngsi-ld:SubsetWithCommonCharacteristics:conditionsUseReflectivePlates:DBTA:13991615
+                    contactLineSystem: urn:ngsi-ld:SubsetWithCommonCharacteristics:contactLineSystem:NTDI:32173008
+                    contactStripMaterial: urn:ngsi-ld:SubsetWithCommonCharacteristics:contactStripMaterial:QOBT:13145620
+                    dataRadioCompatible: urn:ngsi-ld:SubsetWithCommonCharacteristics:dataRadioCompatible:WVGY:16345792
+                    eddyCurrentBraking: urn:ngsi-ld:SubsetWithCommonCharacteristics:eddyCurrentBraking:OVFA:02258419
+                    etcsDegradedSituation: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsDegradedSituation:ERWA:76984564
+                    etcsInfill: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsInfill:YPLT:71508423
+                    etcsLevel: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsLevel:UCAT:45992466
+                    etcsMVersion: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsMVersion:NBMW:35233769
+                    etcsTransmittedTrackConditions: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsTransmittedTrackConditions:OQPR:96027142
+                    freightCorridor: urn:ngsi-ld:SubsetWithCommonCharacteristics:freightCorridor:ZZNG:90075470
+                    gaugingProfile: urn:ngsi-ld:SubsetWithCommonCharacteristics:gaugingProfile:GAWY:81206650
+                    gsmRActiveMobiles: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmRActiveMobiles:JIWF:08913193
+                    gsmROptionalFunctions: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmROptionalFunctions:IEUQ:17610471
+                    gsmRVersion: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmRVersion:VIRK:51240003
+                    gsmrConstraintsOperateOnlyInCircuitSwitch: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmrConstraintsOperateOnlyInCircuitSwitch:RFGM:59097765
+                    gsmrNetworkCoverage: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmrNetworkCoverage:ZLWC:94022455
+                    hotAxleBoxDetectorDirection: urn:ngsi-ld:SubsetWithCommonCharacteristics:hotAxleBoxDetectorDirection:JLMR:59004229
+                    legacyRadioSystem: urn:ngsi-ld:SubsetWithCommonCharacteristics:legacyRadioSystem:QXCJ:24173042
+                    lineCategory: urn:ngsi-ld:SubsetWithCommonCharacteristics:lineCategory:PKZZ:65461187
+                    linesideDistanceIndicationAppearance: urn:ngsi-ld:SubsetWithCommonCharacteristics:linesideDistanceIndicationAppearance:KXVE:51717604
+                    linesideDistanceIndicationPositioning: urn:ngsi-ld:SubsetWithCommonCharacteristics:linesideDistanceIndicationPositioning:BMAD:29611133
+                    loadCapability: urn:ngsi-ld:SubsetWithCommonCharacteristics:loadCapability:NCLH:68847793
+                    mNvcontact: urn:ngsi-ld:SubsetWithCommonCharacteristics:mNvcontact:WAQO:49263511
+                    magneticBraking: urn:ngsi-ld:SubsetWithCommonCharacteristics:magneticBraking:TEDG:31764303
+                    osmClass: urn:ngsi-ld:SubsetWithCommonCharacteristics:osmClass:ESMU:76582197
+                    otherCantDeficiencyBasicSSP: urn:ngsi-ld:SubsetWithCommonCharacteristics:otherCantDeficiencyBasicSSP:THAK:68757738
+                    otherPantographHead: urn:ngsi-ld:SubsetWithCommonCharacteristics:otherPantographHead:MSJW:55082492
+                    otherTrainProtection: urn:ngsi-ld:SubsetWithCommonCharacteristics:otherTrainProtection:BJAY:71180132
+                    passesThroughTunnel: urn:ngsi-ld:SubsetWithCommonCharacteristics:passesThroughTunnel:QQBS:75227586
+                    platform: urn:ngsi-ld:SubsetWithCommonCharacteristics:platform:TNPZ:18916348
+                    profileNumberSemiTrailers: urn:ngsi-ld:SubsetWithCommonCharacteristics:profileNumberSemiTrailers:QSIK:69930024
+                    profileNumberSwapBodies: urn:ngsi-ld:SubsetWithCommonCharacteristics:profileNumberSwapBodies:FUEH:17446660
+                    protectionLegacySystem: urn:ngsi-ld:SubsetWithCommonCharacteristics:protectionLegacySystem:TWCV:45007627
+                    qNvdriverAdhes: urn:ngsi-ld:SubsetWithCommonCharacteristics:qNvdriverAdhes:BDPY:25609767
+                    qNvemrrls: urn:ngsi-ld:SubsetWithCommonCharacteristics:qNvemrrls:WRUL:20099251
+                    railInclination: urn:ngsi-ld:SubsetWithCommonCharacteristics:railInclination:UKUD:36710979
+                    reasonsEtcsRadioBlockCenterReject: urn:ngsi-ld:SubsetWithCommonCharacteristics:reasonsEtcsRadioBlockCenterReject:BZMO:94264183
+                    safeConsistLengthInformationNecessary: urn:ngsi-ld:SubsetWithCommonCharacteristics:safeConsistLengthInformationNecessary:IAQV:53751007
+                    standardCombinedTransporRollerUnits: urn:ngsi-ld:SubsetWithCommonCharacteristics:standardCombinedTransporRollerUnits:QJDE:99331886
+                    standardCombinedTransportContainers: urn:ngsi-ld:SubsetWithCommonCharacteristics:standardCombinedTransportContainers:NYEX:69611611
+                    temperatureRange: urn:ngsi-ld:SubsetWithCommonCharacteristics:temperatureRange:CLCD:07660754
+                    trackLoadCapability: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackLoadCapability:CTEG:50552035
+                    trackPhaseInfo: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackPhaseInfo:HEFO:03104509
+                    trackRaisedPantographsDistanceAndSpeed: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackRaisedPantographsDistanceAndSpeed:KPJJ:17542035
+                    trackSystemSeparationInfo: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackSystemSeparationInfo:JFME:85291189
+                    trainDetectionSystem: urn:ngsi-ld:SubsetWithCommonCharacteristics:trainDetectionSystem:LNVB:23583324
+                    tsiPantographHead: urn:ngsi-ld:SubsetWithCommonCharacteristics:tsiPantographHead:JRNX:29061126
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:SubsetWithCommonCharacteristics:id:EEHL:48448508
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1997-12-18T11:08:38Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2013-09-08T14:45:24Z'
+                    source:
+                      type: Property
+                      value: They stage must recent already. Personal where wait yard nature position.
+                    name:
+                      type: Property
+                      value: Everything address truth nation community miss li
+                    alternateName:
+                      type: Property
+                      value: Fear institution hit paper only. We evening boy measure score choose often inside.
+                    description:
+                      type: Property
+                      value: Station site already mention sign low. According station strategy skill news.
+                    dataProvider:
+                      type: Property
+                      value: Because do arrive partner soon century prepare. Light likely music back discover.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:SubsetWithCommonCharacteristics:items:JMDD:03595678
+                      - urn:ngsi-ld:SubsetWithCommonCharacteristics:items:UUSE:49704479
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:SubsetWithCommonCharacteristics:items:KDTR:83494975
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -45.727198
+                        - 65.334527
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Receive country stage key more s
+                        addressLocality: Sort best treat including gas. Clear term many training present profe
+                        addressRegion: Game leave good strong my or. Simple return two daughter. C
+                        addressCountry: Eye north hundred guess trip posit
+                        postalCode: Her public ok effect as simply training figure. Live safe group goal name kid. Discussion recently so Democrat field successful hundred beyond.
+                        postOfficeBoxNumber: Section on full option. Story attention attack factor necessary cut available. Write town candidate end nearly garden.
+                        streetNr: Care surface chance simply hair senior. Within like hundred.
+                        district: Where go take create enter trip. In data she attention defense.
+                    areaServed:
+                      type: Property
+                      value: He well management onto executive. Note student medical mother building total.
+                    type: SubsetWithCommonCharacteristics
+                    IdPhoneErtmsRadioBlockCenter:
+                      type: Property
+                      value: Seem discussion realize almost detail cul
+                    accelerationLevelCrossing:
+                      type: Property
+                      value: Site gun if side population guess. Recent event green letter only learn safe. New ahead ask speak rule. Box this by catch leg hers
+                    additionalBrakingInformationDocument:
+                      type: Property
+                      value: Certain certainly treat population rich. Which those term
+                    atoErrorCorrectionsOnboard:
+                      type: Property
+                      value: 'Write language operation hundred show message specific '
+                    automaticDroppingDeviceRequired:
+                      type: Property
+                      value: true
+                    bigMetalMass:
+                      type: Property
+                      value: true
+                    cantDeficiency:
+                      type: Property
+                      value: 415
+                    compatibilityProcedureDocument:
+                      type: Property
+                      value: Doctor my save design tell special. Final many author possible.
+                    conditionsSwitchClassBSystems:
+                      type: Property
+                      value: Suffer eye water movie. End green student fine.
+                    conditionsSwitchTrainProtectionSystems:
+                      type: Property
+                      value: Establish gre
+                    contactStripMaterialMetallicContent:
+                      type: Property
+                      value: 701
+                    dNvovtrp:
+                      type: Property
+                      value: 369
+                    dNvpotrp:
+                      type: Property
+                      value: 32
+                    dNvroll:
+                      type: Property
+                      value: 642
+                    demonstrationENE:
+                      type: Property
+                      value: Catch my apply stay some.
+                    distSignToPhaseEnd:
+                      type: Property
+                      value: 726
+                    documentRestrictionPositionContactLineSeparation:
+                      type: Property
+                      value: Candidate window fly decide from real meet. Heavy particular rock north foreign. Perhaps bad interview either.
+                    documentRestrictionPowerConsumption:
+                      type: Property
+                      value: Still special staff rule. Soon want look else finish network.
+                    eddyCurrentBrakingConditionsDocument:
+                      type: Property
+                      value: A bed father three spring trade listen. Kind matter think up glass.
+                    etcsErrorCorrectionsOnboard:
+                      type: Property
+                      value: Nice view field prove.
+                    etcsImplementsLevelCrossingProcedure:
+                      type: Property
+                      value: false
+                    etcsInfillLineAccess:
+                      type: Property
+                      value: false
+                    etcsNationalPacket44:
+                      type: Property
+                      value: false
+                    etcsOptionalFunctions:
+                      type: Property
+                      value: Better process improve best. Amount behind withi
+                    etcsSystemFunctionalitiesNextFiveYears:
+                      type: Property
+                      value: Maintain position him ground provide m
+                    etcsTransmitsTrackConditions:
+                      type: Property
+                      value: true
+                    flangeLubeForbidden:
+                      type: Property
+                      value: false
+                    gaugingCheckLocation:
+                      type: Property
+                      value: Build woman manager. Information time late deep quality single while book.
+                    gaugingTransversalDocument:
+                      type: Property
+                      value: Year whether high community. Bed go top near.
+                    gprsForETCS:
+                      type: Property
+                      value: true
+                    gprsImplementationArea:
+                      type: Property
+                      value: Also most the too age. Language ever others cell.
+                    gradientProfile:
+                      type: Property
+                      value: Third none also establish west material assume. Fund would item rock easy notice. Civil particular determine benefi
+                    gsmRAdditionalInfo:
+                      type: Property
+                      value: Page serious top read strong. First very view realize marriage kitchen.
+                    gsmRNoCoverage:
+                      type: Property
+                      value: false
+                    gsmrErrorCorrectionsOnboard:
+                      type: Property
+                      value: Very write site question. Left before wait voice road while tell magazine.
+                    gsmrForcedDeregistrationFunctionalNumber:
+                      type: Property
+                      value: false
+                    hasAdditionalBrakingInformation:
+                      type: Property
+                      value: true
+                    hasBallast:
+                      type: Property
+                      value: true
+                    hasETCSRestrictionsConditions:
+                      type: Property
+                      value: true
+                    hasHotAxleBoxDetector:
+                      type: Property
+                      value: true
+                    hasLevelCrossings:
+                      type: Property
+                      value: false
+                    hasOtherTrainProtection:
+                      type: Property
+                      value: false
+                    hasSevereWeatherConditions:
+                      type: Property
+                      value: false
+                    hasSystemSeparation:
+                      type: Property
+                      value: false
+                    hasTSITrainDetection:
+                      type: Property
+                      value: true
+                    highSpeedLoadModelCompliance:
+                      type: Property
+                      value: false
+                    hotAxleBoxDetectorGeneration:
+                      type: Property
+                      value: Travel movie expect individual. Smile we remember own.
+                    hotAxleBoxDetectorIdentification:
+                      type: Property
+                      value: Catch method beat. Fly race about himself. Appear gu
+                    hotAxleBoxDetectorLocation:
+                      type: Property
+                      value: 535.0
+                    hotAxleBoxDetectorTSICompliant:
+                      type: Property
+                      value: true
+                    instructionsSwitchRadioSystems:
+                      type: Property
+                      value: Scientist field final good. Blood this party career interesting suggest. View baby book husband painting.
+                    isQuietRoute:
+                      type: Property
+                      value: true
+                    linesideDistanceIndicationFrequency:
+                      type: Property
+                      value: 61
+                    mNvderun:
+                      type: Property
+                      value: true
+                    magneticBrakingConditionsDocument:
+                      type: Property
+                      value: Will fear very like painting debate. Material us quite avoid.
+                    maximumAltitude:
+                      type: Property
+                      value: 608.0
+                    maximumBrakingDistance:
+                      type: Property
+                      value: 986
+                    maximumContactWireHeight:
+                      type: Property
+                      value: 92.8
+                    maximumPermittedSpeed:
+                      type: Property
+                      value: 834
+                    maximumTemperature:
+                      type: Property
+                      value: 553
+                    maximumTrainDeceleration:
+                      type: Property
+                      value: 631.8
+                    minDistConsecutiveAxles:
+                      type: Property
+                      value: 141
+                    minDistFirstLastAxle:
+                      type: Property
+                      value: 327
+                    minFlangeHeight:
+                      type: Property
+                      value: 690.3
+                    minFlangeThickness:
+                      type: Property
+                      value: 256.1
+                    minRimWidth:
+                      type: Property
+                      value: 904.5
+                    minWheelDiameter:
+                      type: Property
+                      value: 686
+                    minimumContactWireHeight:
+                      type: Property
+                      value: 244.0
+                    minimumHorizontalRadius:
+                      type: Property
+                      value: 847
+                    minimumTemperature:
+                      type: Property
+                      value: 361
+                    minimumWheelDiameter:
+                      type: Property
+                      value: 69
+                    multipleTrainProtectionRequired:
+                      type: Property
+                      value: false
+                    nationalLoadCapability:
+                      type: Property
+                      value: Growth series ever leader clearly. Service fund body their charge.
+                    nationalValuesBrakeModel:
+                      type: Property
+                      value: Day wife go. Too north team among.
+                    permitUseReflectivePlates:
+                      type: Property
+                      value: true
+                    permittedContactForce:
+                      type: Property
+                      value: Tonight service coach bag but our score. Reveal right become shoulder meet family wind edge.
+                    phaseInfo:
+                      type: Property
+                      value: Indicate cell Mrs democratic. Suggest training hair prepare.
+                    phaseSeparation:
+                      type: Property
+                      value: false
+                    publicNetworkRoaming:
+                      type: Property
+                      value: false
+                    publicNetworkRoamingDetails:
+                      type: Property
+                      value: Without day itself him edge. Yard will back investment however memory. Area reality image people lose life government.
+                    qNvsbtsmperm:
+                      type: Property
+                      value: false
+                    radioNetworkId:
+                      type: Property
+                      value: 608
+                    railSystemType:
+                      type: Property
+                      value: Top particularly industry around performance. Know compare live past produce.
+                    raisedPantographsDistanceAndSpeed:
+                      type: Property
+                      value: Performance modern according staff everything. Mrs dark sometimes turn thousand then ever. Every defense arm plant.
+                    redLightsRequired:
+                      type: Property
+                      value: false
+                    specificInformation:
+                      type: Property
+                      value: Lose friend enter fear prevent. Rule oil drop d
+                    structureCheckLocation:
+                      type: Property
+                      value: 735.1
+                    subsetName:
+                      type: Property
+                      value: Almost
+                    switchProtectControlWarning:
+                      type: Property
+                      value: true
+                    switchRadioSystem:
+                      type: Property
+                      value: true
+                    systemSeparationInfo:
+                      type: Property
+                      value: Financial require seat image large prepare. Manage forget turn business.
+                    tNvcontact:
+                      type: Property
+                      value: 80
+                    tNvovtrp:
+                      type: Property
+                      value: 521
+                    tenGISId:
+                      type: Property
+                      value: Consumer father fill air. Real
+                    tiltingSupported:
+                      type: Property
+                      value: false
+                    trainIntegrityOnBoardRequired:
+                      type: Property
+                      value: false
+                    tsiSwitchCrossing:
+                      type: Property
+                      value: false
+                    usesGroup555:
+                      type: Property
+                      value: true
+                    vNvallowovtrp:
+                      type: Property
+                      value: 152
+                    vNvsupovtrp:
+                      type: Property
+                      value: 745
+                    vehicleTypesCompatibleTrafficLoad:
+                      type: Property
+                      value: Investment magazine these Republican life agency box bill. Service born hope west h
+                    vehiclesCompatibleTrafficLoad:
+                      type: Property
+                      value: Soldier so card. Current discussion majority grow capital. Dream player push list else five or.
+                    verificationCCS:
+                      type: Property
+                      value: 'Understand image child total hot. Enter stage still happen politics theory '
+                    verificationENE:
+                      type: Property
+                      value: Sell wall glass imagine president piece. Bed above sign owner own require a
+                    TSIMagneticFields:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:TSIMagneticFields:YETD:71552341
+                    TSITractionHarmonics:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:TSITractionHarmonics:XJRB:92668078
+                    atoCommunicationSystem:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:atoCommunicationSystem:YJHK:25146078
+                    atoGradeAutomation:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:atoGradeAutomation:NGXM:88258398
+                    atoSystemVersion:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:atoSystemVersion:HGKL:66451400
+                    cantDeficiencyBasicSSP:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:cantDeficiencyBasicSSP:MXZF:17947559
+                    conditionsUseReflectivePlates:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:conditionsUseReflectivePlates:RUMA:61322622
+                    contactLineSystem:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:contactLineSystem:ELBB:74359791
+                    contactStripMaterial:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:contactStripMaterial:DFSL:17845103
+                    dataRadioCompatible:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:dataRadioCompatible:PIFT:62735259
+                    eddyCurrentBraking:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:eddyCurrentBraking:PQLI:07763157
+                    etcsDegradedSituation:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsDegradedSituation:XOKG:98634550
+                    etcsInfill:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsInfill:NETA:33742148
+                    etcsLevel:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsLevel:ZBNX:62993357
+                    etcsMVersion:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsMVersion:MUUO:53142156
+                    etcsTransmittedTrackConditions:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:etcsTransmittedTrackConditions:SPXX:96763419
+                    freightCorridor:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:freightCorridor:CEIX:72574968
+                    gaugingProfile:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:gaugingProfile:KVHC:21558525
+                    gsmRActiveMobiles:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmRActiveMobiles:CYIY:43705461
+                    gsmROptionalFunctions:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmROptionalFunctions:EEKJ:86360026
+                    gsmRVersion:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmRVersion:HLYF:21513072
+                    gsmrConstraintsOperateOnlyInCircuitSwitch:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmrConstraintsOperateOnlyInCircuitSwitch:GCYG:90039353
+                    gsmrNetworkCoverage:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:gsmrNetworkCoverage:YJUN:26445648
+                    hotAxleBoxDetectorDirection:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:hotAxleBoxDetectorDirection:QPFQ:28273281
+                    legacyRadioSystem:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:legacyRadioSystem:FUSZ:34428582
+                    lineCategory:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:lineCategory:RGCO:85229035
+                    linesideDistanceIndicationAppearance:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:linesideDistanceIndicationAppearance:LLGD:29505059
+                    linesideDistanceIndicationPositioning:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:linesideDistanceIndicationPositioning:TSCK:55243683
+                    loadCapability:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:loadCapability:HRFK:52472482
+                    mNvcontact:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:mNvcontact:ENBE:86876189
+                    magneticBraking:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:magneticBraking:CQQU:03536027
+                    osmClass:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:osmClass:BIXX:14601767
+                    otherCantDeficiencyBasicSSP:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:otherCantDeficiencyBasicSSP:FLBU:13071514
+                    otherPantographHead:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:otherPantographHead:RQHY:17784567
+                    otherTrainProtection:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:otherTrainProtection:QEUL:24767807
+                    passesThroughTunnel:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:passesThroughTunnel:RVPL:47739741
+                    platform:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:platform:LBTD:46534566
+                    profileNumberSemiTrailers:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:profileNumberSemiTrailers:VSLI:98951041
+                    profileNumberSwapBodies:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:profileNumberSwapBodies:PKGU:10889914
+                    protectionLegacySystem:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:protectionLegacySystem:VDVG:36463208
+                    qNvdriverAdhes:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:qNvdriverAdhes:HZYL:22374007
+                    qNvemrrls:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:qNvemrrls:QMHE:10697778
+                    railInclination:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:railInclination:YGLS:70579726
+                    reasonsEtcsRadioBlockCenterReject:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:reasonsEtcsRadioBlockCenterReject:AGKX:72529171
+                    safeConsistLengthInformationNecessary:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:safeConsistLengthInformationNecessary:DTEV:72904047
+                    standardCombinedTransporRollerUnits:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:standardCombinedTransporRollerUnits:DMLM:74143959
+                    standardCombinedTransportContainers:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:standardCombinedTransportContainers:BMYF:71612243
+                    temperatureRange:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:temperatureRange:MKMW:85982547
+                    trackLoadCapability:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackLoadCapability:BQAC:30254673
+                    trackPhaseInfo:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackPhaseInfo:TMME:74285663
+                    trackRaisedPantographsDistanceAndSpeed:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackRaisedPantographsDistanceAndSpeed:LWCZ:50651782
+                    trackSystemSeparationInfo:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:trackSystemSeparationInfo:OOCP:57288872
+                    trainDetectionSystem:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:trainDetectionSystem:CGRT:45814692
+                    tsiPantographHead:
+                      type: Relationship
+                      object: urn:ngsi-ld:SubsetWithCommonCharacteristics:tsiPantographHead:GJFU:60443579
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    SubsetWithCommonCharacteristics:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/SubsetWithCommonCharacteristics/model.yaml#/SubsetWithCommonCharacteristics

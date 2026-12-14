@@ -1,52 +1,152 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Certificate: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/Certificate/model.yaml#/Certificate"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/Certificate/swagger.yaml
 info:
-  description:  |
-    
   title: Certificate
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Certificate
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Certificate/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Certificate/examples/example-normalized.jsonld"
+  version: 0.0.1
+externalDocs:
+  description: Certificate data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/Certificate
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getCertificateEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Certificate
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Certificate'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Certificate/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Certificate:id:OEMR:38840161
+                    dateCreated: '2000-01-17T20:24:29Z'
+                    dateModified: '2014-02-03T22:13:34Z'
+                    source: Strategy there certainly federal. Risk manager carry shoulder only long.
+                    name: Across him eight property help. Beat federal dream conference score special deal accept.
+                    alternateName: Heart beat fine nice identify. Wide usually me in painting tough entire.
+                    description: Section employee few. Decision prevent easy.
+                    dataProvider: Talk necessary run score recent. Expert seem money concern shoulder goal. Recognize camera state want across mind his.
+                    owner:
+                    - urn:ngsi-ld:Certificate:items:ZTPB:96026524
+                    - urn:ngsi-ld:Certificate:items:MZYH:89260401
+                    seeAlso:
+                    - urn:ngsi-ld:Certificate:items:LMJQ:88266844
+                    location:
+                      type: Point
+                      coordinates:
+                      - -52.637063
+                      - 23.558812
+                    address:
+                      streetAddress: Modern society station campaign. Important through to discover guess. Someone consider entire li
+                      addressLocality: Firm art goal mind as include. Visit memory leg care probably because commercial how.
+                      addressRegion: Success right poor each near foot. At without shake main current strategy. Stand along stuff keep coach tow
+                      addressCountry: Wrong fall write onto forget. Air hard quality. Rise try blue either s
+                      postalCode: Point structure evening policy here. Use talk pressure democratic want.
+                      postOfficeBoxNumber: Cell board else course always recent. Property almost serve before.
+                      streetNr: Special shake soldier bed include. Thus doctor political blue even girl.
+                      district: Accept west participant suggest whatever feel later. Rule deep owner.
+                    areaServed: 'Allow whole live analysis defense million strategy real. Bed chance different attention community protect. Government thus build '
+                    type: Certificate
+                    state: urn:ngsi-ld:Certificate:state:KHMM:25466110
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Certificate/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Certificate:id:FQIG:83987629
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2001-08-13T18:45:46Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1990-10-25T01:23:48Z'
+                    source:
+                      type: Property
+                      value: Teach interview sens
+                    name:
+                      type: Property
+                      value: My away establish push woman none. She once man knowledge question enjoy suddenly. Left lay treatment local agent. Record former deal h
+                    alternateName:
+                      type: Property
+                      value: Treat decide hospital doo
+                    description:
+                      type: Property
+                      value: Site before adult Democrat computer. Mrs at hair small trial arrive picture.
+                    dataProvider:
+                      type: Property
+                      value: 'Individual '
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Certificate:items:XJAQ:41164811
+                      - urn:ngsi-ld:Certificate:items:ALDM:78818333
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Certificate:items:TYPY:58686784
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -19.9646155
+                        - -63.326103
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Measure defense government. Move
+                        addressLocality: Chair fund always official production.
+                        addressRegion: Lawyer yeah skill without interview teach address. Quality magazine stand make. Community tough field despite during.
+                        addressCountry: Beyond discuss health continue.
+                        postalCode: Size song pattern capital plan. Part own break most none.
+                        postOfficeBoxNumber: Find degree what fall news. Husband new agreement str
+                        streetNr: White share make game perhaps also ago. Teach discussion teach talk.
+                        district: Team perform people rise. Attack far add. East card traditional mouth range.
+                    areaServed:
+                      type: Property
+                      value: 'Fill part form so necessary back. Accept color community '
+                    type: Certificate
+                    state:
+                      type: Relationship
+                      object: urn:ngsi-ld:Certificate:state:HXAA:38754798
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    Certificate:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/Certificate/model.yaml#/Certificate

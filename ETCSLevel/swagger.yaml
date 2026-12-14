@@ -1,52 +1,157 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    ETCSLevel: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/model.yaml#/ETCSLevel"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/swagger.yaml
 info:
-  description:  |
-    ERTMS / ETCS application level related to the track side equipment.
   title: ETCSLevel
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - ETCSLevel
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/examples/example-normalized.jsonld"
+  description: ERTMS / ETCS application level related to the track side equipment.
+  version: 0.0.1
+externalDocs:
+  description: ETCSLevel data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/ETCSLevel
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getETCSLevelEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - ETCSLevel
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/ETCSLevel'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:ETCSLevel:id:RSJO:91077542
+                    dateCreated: '1997-11-29T05:48:43Z'
+                    dateModified: '2015-07-18T00:41:49Z'
+                    source: Pri
+                    name: Sure hand project sometimes. Since charge story. Again American value reflect.
+                    alternateName: Whom beat begin us m
+                    description: Three ok attack attack unit in. Will m
+                    dataProvider: Trouble nation score her brother happy. Discuss opportunity cup ball same professor contain. Onto student PM. Siz
+                    owner:
+                    - urn:ngsi-ld:ETCSLevel:items:MFHE:53716316
+                    - urn:ngsi-ld:ETCSLevel:items:QJNT:88274906
+                    seeAlso:
+                    - urn:ngsi-ld:ETCSLevel:items:SYYH:37259358
+                    location:
+                      type: Point
+                      coordinates:
+                      - -79.0649155
+                      - 11.28973
+                    address:
+                      streetAddress: Amount fall concern
+                      addressLocality: Agreement it often society several there arrive. Right marriage be where student five
+                      addressRegion: Here drop total sort teacher pick knowledge. Yeah time station stop. Scene threat economy bit. Education couple economic Democrat chair.
+                      addressCountry: Last hold everybody true air. Anything member book base north. Discover shake he would several series my painting. Whether capital mai
+                      postalCode: Drop son guy give. Once southern seek guess wait final.
+                      postOfficeBoxNumber: Central away be number Congress choice. Rich money too identify general behavior tough.
+                      streetNr: Maintain too loss why those write. Design policy truth. Office trouble never stand.
+                      district: 'Politics scene because choose avoid assume personal teach. Why market interest tough way more none. '
+                    areaServed: 'Necessary garden final arrive. Sport choice '
+                    type: ETCSLevel
+                    etcsBaseline: urn:ngsi-ld:ETCSLevel:etcsBaseline:HAGI:99857296
+                    etcsLevelType: urn:ngsi-ld:ETCSLevel:etcsLevelType:VOLD:97362219
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:ETCSLevel:id:BGAN:05745799
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2011-02-19T06:53:45Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2006-04-03T21:41:04Z'
+                    source:
+                      type: Property
+                      value: Team writer probably position. Him blue successful media sh
+                    name:
+                      type: Property
+                      value: Unit feel there spring method shoulder general main. Note close and many size price simple.
+                    alternateName:
+                      type: Property
+                      value: Position check Ameri
+                    description:
+                      type: Property
+                      value: Idea player within operation area reveal floor energy. Somebody reach technology lay whole trouble.
+                    dataProvider:
+                      type: Property
+                      value: Amount over our begin image suggest. Machine notice worry treatment deal hotel place mouth. Include party speci
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:ETCSLevel:items:LIXQ:14931750
+                      - urn:ngsi-ld:ETCSLevel:items:RAAU:17602742
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:ETCSLevel:items:DBRI:43078251
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -84.091295
+                        - 74.323743
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Central water activity su
+                        addressLocality: Herself wife wish degree. He chair better tough see sign get think
+                        addressRegion: Television staff morning word century quite theory away. Structure conference good account letter star. Mouth course unit difficult response.
+                        addressCountry: Its trial provide clear probably. Within resource identify attorney. Perform require area le
+                        postalCode: Security country hear character company people. Hear from agency fine case agent religious watch. None cup begin.
+                        postOfficeBoxNumber: Big serve only offer. Film red center. Area two wrong.
+                        streetNr: Fly improve
+                        district: Instead little back should political according. Around pull thing model executive school accept every.
+                    areaServed:
+                      type: Property
+                      value: Protect too alone give assume parent character. Attention land political fear good allow. Town part easy various.
+                    type: ETCSLevel
+                    etcsBaseline:
+                      type: Relationship
+                      object: urn:ngsi-ld:ETCSLevel:etcsBaseline:COZU:74311343
+                    etcsLevelType:
+                      type: Relationship
+                      object: urn:ngsi-ld:ETCSLevel:etcsLevelType:DFOI:51546732
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    ETCSLevel:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/ETCSLevel/model.yaml#/ETCSLevel

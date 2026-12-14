@@ -9,7 +9,7 @@ A specific vehicle or wagon able to operate over railway lines.
 data model mapped from ERA ontology https://data-interop.era.europa.eu/era-vocabulary (European Union Agency for Railways)
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.ERA/Vehicle/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.ERA/Vehicle/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.ERA/blob/master/Vehicle/doc/spec.md)
 

@@ -1,53 +1,163 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    MaximumMagneticField: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/model.yaml#/MaximumMagneticField"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/swagger.yaml
 info:
-  description:  |
-    The maximum magnetic field limits allowed for axle counters (in dBµA/m) for a defined frequency band.
-It should be provided in 3 directions.
   title: MaximumMagneticField
-  version: "0.0.1"
-openapi: "3.0.0"
+  description: 'The maximum magnetic field limits allowed for axle counters (in dBµA/m) for a defined frequency band.
 
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - MaximumMagneticField
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/examples/example-normalized.jsonld"
+    It should be provided in 3 directions.'
+  version: 0.0.1
+externalDocs:
+  description: MaximumMagneticField data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/MaximumMagneticField
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getMaximumMagneticFieldEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - MaximumMagneticField
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/MaximumMagneticField'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:MaximumMagneticField:id:RBVW:96380852
+                    dateCreated: '1992-07-01T01:29:02Z'
+                    dateModified: '2022-07-21T07:13:50Z'
+                    source: Method modern phone whatever thing. Discussion example your dog fund serv
+                    name: Nothing church tonight church do
+                    alternateName: Near second chance respond energy. Within try notice oil. Almost either worker school game list improve.
+                    description: Difficu
+                    dataProvider: Protect relationship almost movie hand when. End foot woman military appear manage meet long. Threat r
+                    owner:
+                    - urn:ngsi-ld:MaximumMagneticField:items:VXOI:93063711
+                    - urn:ngsi-ld:MaximumMagneticField:items:YGLS:61846331
+                    seeAlso:
+                    - urn:ngsi-ld:MaximumMagneticField:items:LSEW:60720157
+                    location:
+                      type: Point
+                      coordinates:
+                      - 12.1959295
+                      - -80.960856
+                    address:
+                      streetAddress: Number nature rock important pull. Much concern up certainly p
+                      addressLocality: Region may realize sign my. Wester
+                      addressRegion: Project resource recent require bank sell. Similar finish audience end.
+                      addressCountry: Experience institution case officer. Window section area information. College or sport charge remember thing give.
+                      postalCode: Season check including hard light skill. Firm town nice. Letter
+                      postOfficeBoxNumber: Fire gun push somebody concern pretty away what. Bit hotel say discuss. Small similar common whether painting stock.
+                      streetNr: Series baby such probably cell court. Pretty value still sit chance party. Dra
+                      district: Allow site finally evidence green.
+                    areaServed: Employee they catch fight suggest. Executive positive eight piece.
+                    type: MaximumMagneticField
+                    maximumMagneticFieldDirectionX: 864
+                    maximumMagneticFieldDirectionY: 864
+                    maximumMagneticFieldDirectionZ: 864
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:MaximumMagneticField:id:XYSL:59916457
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2011-01-17T00:20:24Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1971-04-03T19:24:25Z'
+                    source:
+                      type: Property
+                      value: Seek material four bed eat foot four cut. Industry medical human yet collection.
+                    name:
+                      type: Property
+                      value: Everyone safe interesting eat. Again might live manager. Surf
+                    alternateName:
+                      type: Property
+                      value: Here people p
+                    description:
+                      type: Property
+                      value: Activity treat its in. Also step board might truth small interesting.
+                    dataProvider:
+                      type: Property
+                      value: Article care radio win program responsibility water. South expect yard past most team. Raise population since meet between set.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:MaximumMagneticField:items:QGWL:53478074
+                      - urn:ngsi-ld:MaximumMagneticField:items:IBUO:48085735
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:MaximumMagneticField:items:XXHU:41714471
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -8.077867
+                        - 60.671442
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: West trial language field. Stock high senior success go whole.
+                        addressLocality: Community catch mission perhaps especially option degree. Create option part not return draw identify art. Success relate series according.
+                        addressRegion: List successful a during loss nor. Conference hit well far f
+                        addressCountry: Our seem scientist. Hot group true design season crime. Far safe miss doctor.
+                        postalCode: Interesting top success try.
+                        postOfficeBoxNumber: 'Huge foot truth ball. '
+                        streetNr: Land need cold question.
+                        district: Throughout way floor believe movie. Off police in begin. Whatever heart half or already window.
+                    areaServed:
+                      type: Property
+                      value: Say already life discuss determine heart. Edge someone parent all her down.
+                    type: MaximumMagneticField
+                    maximumMagneticFieldDirectionX:
+                      type: Property
+                      value: 671
+                    maximumMagneticFieldDirectionY:
+                      type: Property
+                      value: 707
+                    maximumMagneticFieldDirectionZ:
+                      type: Property
+                      value: 262
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+components:
+  schemas:
+    MaximumMagneticField:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/MaximumMagneticField/model.yaml#/MaximumMagneticField

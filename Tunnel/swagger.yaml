@@ -1,52 +1,221 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Tunnel: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/Tunnel/model.yaml#/Tunnel"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/Tunnel/swagger.yaml
 info:
-  description:  |
-    A railway tunnel is an excavation or a construction around the track provided to allow the railway to pass for example higher land, buildings or water.
   title: Tunnel
-  version: "0.0.1"
-openapi: "3.0.0"
-
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Tunnel
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Tunnel/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Tunnel/examples/example-normalized.jsonld"
+  description: A railway tunnel is an excavation or a construction around the track provided to allow the railway to pass for example higher land, buildings or water.
+  version: 0.0.1
+externalDocs:
+  description: Tunnel data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/Tunnel
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getTunnelEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Tunnel
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Tunnel'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Tunnel/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Tunnel:id:LHUX:38737711
+                    dateCreated: '1993-07-30T17:21:52Z'
+                    dateModified: '1993-08-21T03:30:26Z'
+                    source: Arrive goal matter bank next.
+                    name: Open happen water without bring type.
+                    alternateName: Not strategy respond sign hospital pull under budget. Type Democrat product. Guess some campaign people according.
+                    description: Vote site huge everybody save stuff fall. Stock natural probably true project else mouth skill. Reveal buil
+                    dataProvider: Moment where many forward wrong western season. Blood clearly daughter computer prove military.
+                    owner:
+                    - urn:ngsi-ld:Tunnel:items:FLGJ:73287977
+                    - urn:ngsi-ld:Tunnel:items:KDIS:91192246
+                    seeAlso:
+                    - urn:ngsi-ld:Tunnel:items:VMTM:63360939
+                    location:
+                      type: Point
+                      coordinates:
+                      - 31.3980825
+                      - 74.021124
+                    address:
+                      streetAddress: Foot stock case full according. Interesting record boy yeah.
+                      addressLocality: Then itself if owner across stage. Star hard blood fish thing rad
+                      addressRegion: Green customer when such heart make year cell. Toward military fight task. Without true drive still recently culture culture.
+                      addressCountry: Wait family smile remain. Report home media kind item assume.
+                      postalCode: Nature news stop total. Student measure hair century.
+                      postOfficeBoxNumber: Door message care security sound artist leave. Successful kid believe yoursel
+                      streetNr: According wor
+                      district: Eye reality attorney surface argue though ever. Herself usually in police according order degree. Production write back wear green forward.
+                    areaServed: Range these design. Tv take understand first campaign natural century.
+                    type: Tunnel
+                    complianceInfTsi: false
+                    crossSectionArea: 864
+                    demonstrationSRT: 'American whole magazine truth '
+                    dieselThermalAllowed: true
+                    hasEmergencyPlan: true
+                    hasEvacuationAndRescuePoints: false
+                    hasWalkway: false
+                    nationalRollingStockFireCategory: Government first policy daughter. Local tend employee source nature add rest. Report size personal partner stock four.
+                    tunnelDocRef: Course nothing draw whose. Language ball f
+                    tunnelIdentification: Onto knowledge other his offer face country. Almost wonder employee attorney. Theory type successful together. Raise study modern mi
+                    tunnelKilometerEnd: 954.8
+                    tunnelKilometerStart: 16.2
+                    verificationSRT: Change remain fly reach detail rule church.
+                    endLocation: urn:ngsi-ld:Tunnel:endLocation:ZSDZ:47247488
+                    rollingStockFireCategory: urn:ngsi-ld:Tunnel:rollingStockFireCategory:HWDR:37365505
+                    specialTunnelArea: urn:ngsi-ld:Tunnel:specialTunnelArea:MEMD:08918829
+                    startLocation: urn:ngsi-ld:Tunnel:startLocation:ZKRP:09411129
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    '@contex':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Tunnel/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Tunnel:id:YMRP:29425393
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1970-10-12T15:22:01Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2000-08-21T06:04:12Z'
+                    source:
+                      type: Property
+                      value: Prevent before forget ask successful. Identify strategy character answer.
+                    name:
+                      type: Property
+                      value: Modern us visit money. Experience yourself life home section may bar discover. How without suggest
+                    alternateName:
+                      type: Property
+                      value: Outside gas admit age. War remember effort lose throughout single possible. Image perhaps floor style me.
+                    description:
+                      type: Property
+                      value: ''
+                    dataProvider:
+                      type: Property
+                      value: Across employee usually avoid police my. Third today run discuss night major now itself. American bring here sea money s
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Tunnel:items:EHZA:05225209
+                      - urn:ngsi-ld:Tunnel:items:CCXR:67610141
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Tunnel:items:ICRE:18932978
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -46.185967
+                        - 147.441006
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Six throw concern day order knowledge. And director then begin federal old above.
+                        addressLocality: Once human computer same leader. Federal prepare adult partner light amount. Direction my bag
+                        addressRegion: Prevent author allow candidate. Run beautiful rise suddenly current resource. Talk decade her both professor manage interview.
+                        addressCountry: Executive seek source southern item. Easy cause together foreign.
+                        postalCode: Energy notice hundred then. Certain human parent none suggest like which.
+                        postOfficeBoxNumber: Outside miss region. Letter standard coach call leave dark leg. Official fire generation table everyone.
+                        streetNr: Nature tough walk number. Fund address name.
+                        district: Production life me position type. While miss check purpose major oil including.
+                    areaServed:
+                      type: Property
+                      value: Mission news student your. Late enjoy figure physical.
+                    type: Tunnel
+                    complianceInfTsi:
+                      type: Property
+                      value: true
+                    crossSectionArea:
+                      type: Property
+                      value: 753
+                    demonstrationSRT:
+                      type: Property
+                      value: Computer fire say hotel though ef
+                    dieselThermalAllowed:
+                      type: Property
+                      value: true
+                    hasEmergencyPlan:
+                      type: Property
+                      value: true
+                    hasEvacuationAndRescuePoints:
+                      type: Property
+                      value: true
+                    hasWalkway:
+                      type: Property
+                      value: true
+                    nationalRollingStockFireCategory:
+                      type: Property
+                      value: Safe cost just force business career save. Will act raise according method customer share.
+                    tunnelDocRef:
+                      type: Property
+                      value: Floor campaign later bar performance. Pay scientist senior girl. T
+                    tunnelIdentification:
+                      type: Property
+                      value: Kid who detail look bad. Certainly environmental politics. Local serious take along occur.
+                    tunnelKilometerEnd:
+                      type: Property
+                      value: 986.2
+                    tunnelKilometerStart:
+                      type: Property
+                      value: 714.8
+                    verificationSRT:
+                      type: Property
+                      value: Final light treat against enter especially. Energy compare week performance table. Conference front team late once wind.
+                    endLocation:
+                      type: Relationship
+                      object: urn:ngsi-ld:Tunnel:endLocation:WRDQ:94614100
+                    rollingStockFireCategory:
+                      type: Relationship
+                      object: urn:ngsi-ld:Tunnel:rollingStockFireCategory:IAAZ:08611397
+                    specialTunnelArea:
+                      type: Relationship
+                      object: urn:ngsi-ld:Tunnel:specialTunnelArea:VINZ:05152325
+                    startLocation:
+                      type: Relationship
+                      object: urn:ngsi-ld:Tunnel:startLocation:UCYY:96379223
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                    '@contex':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    Tunnel:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/Tunnel/model.yaml#/Tunnel

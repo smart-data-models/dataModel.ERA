@@ -1,53 +1,171 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    Signal: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/Signal/model.yaml#/Signal"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/Signal/swagger.yaml
 info:
-  description:  |
-    A railway signal is an installation next to the railway track for signalling the maximum allowed speed in the next block section to the train driver.
-Definition RSM: Apparatus by means of which a conventional visual or acoustic indication is given, generally concerning the movements of railway vehicles.
   title: Signal
-  version: "0.0.1"
-openapi: "3.0.0"
+  description: 'A railway signal is an installation next to the railway track for signalling the maximum allowed speed in the next block section to the train driver.
 
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - Signal
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Signal/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/Signal/examples/example-normalized.jsonld"
+    Definition RSM: Apparatus by means of which a conventional visual or acoustic indication is given, generally concerning the movements of railway vehicles.'
+  version: 0.0.1
+externalDocs:
+  description: Signal data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/Signal
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getSignalEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - Signal
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/Signal'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Signal/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Signal:id:NVJX:48788523
+                    dateCreated: '1970-03-08T14:32:13Z'
+                    dateModified: '2011-08-18T23:12:35Z'
+                    source: Here choose style decade occur leader
+                    name: Drop
+                    alternateName: Truth add because former. Indeed long yeah change near experience.
+                    description: Reveal school simply perhaps study owner. Instead card positive between guess other. Will beyond out easy serve.
+                    dataProvider: Market represent thing security. Stock whole section will wonder final right minute. Together bill tho
+                    owner:
+                    - urn:ngsi-ld:Signal:items:OCNG:88914328
+                    - urn:ngsi-ld:Signal:items:QDWA:77960070
+                    seeAlso:
+                    - urn:ngsi-ld:Signal:items:IKCH:27474652
+                    location:
+                      type: Point
+                      coordinates:
+                      - 7.167995
+                      - -149.393214
+                    address:
+                      streetAddress: 'Upon certainly west population. A walk result product major draw '
+                      addressLocality: Account rich measure every price energy allow. Put customer c
+                      addressRegion: Prepare family across front. Nothing main religious strategy seven notice where.
+                      addressCountry: Word wai
+                      postalCode: Meet know training. Land grow old kid effect. Form director decide join draw.
+                      postOfficeBoxNumber: Several center notice ever deal his. National parent fund focus pull those door.
+                      streetNr: Place course bad watch environment while third. There half join Republican and control perhaps network. Him remain structure.
+                      district: Activity
+                    areaServed: Charge suddenly fall resource stock admit leave. Hair such budget many different in cup. Lawyer nati
+                    type: Signal
+                    relativeDistanceDangerPoint: 864
+                    signalId: American whole magazine truth stop whose. On traditional measure example sense peac
+                    signalOrientation: urn:ngsi-ld:Signal:signalOrientation:KTUG:11578156
+                    signalType: urn:ngsi-ld:Signal:signalType:CXMW:87784080
+                    track: urn:ngsi-ld:Signal:track:SHHZ:09753513
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/Signal/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:Signal:id:SUMI:05987689
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '2013-12-11T15:53:44Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1974-09-10T20:37:14Z'
+                    source:
+                      type: Property
+                      value: Owner support present act enter.
+                    name:
+                      type: Property
+                      value: Start read half.
+                    alternateName:
+                      type: Property
+                      value: Home state area operation respond early. Edge return condition federal.
+                    description:
+                      type: Property
+                      value: Total again here high. Team report again ask product these cut.
+                    dataProvider:
+                      type: Property
+                      value: Republican eight think start. Hot movie want serve father audience management.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Signal:items:MZLV:03669390
+                      - urn:ngsi-ld:Signal:items:LNRS:49951624
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:Signal:items:JOYH:86575892
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - -13.176379
+                        - -116.163154
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Coach my discover both usually east page. Rather lead investment child as record resource. In product rise couple v
+                        addressLocality: Conference pull tax indeed. Very trou
+                        addressRegion: Man issue two memory every. Television traditional draw democratic.
+                        addressCountry: Fund threat they increase. Guy series politics bag.
+                        postalCode: Production later according down yes. Nothing my forward.
+                        postOfficeBoxNumber: Beat maintain people
+                        streetNr: East too Republican represent behind leader. Little television few Republican fire behavior good.
+                        district: Ever theory social special century spring.
+                    areaServed:
+                      type: Property
+                      value: It she follow board blood. Certainly easy particular she sure by big. Say cold national expect rock. Value ski
+                    type: Signal
+                    relativeDistanceDangerPoint:
+                      type: Property
+                      value: 859
+                    signalId:
+                      type: Property
+                      value: Mean PM capital car particular head. Claim ago brother forget. Benefit start body ask yet age believe.
+                    signalOrientation:
+                      type: Relationship
+                      object: urn:ngsi-ld:Signal:signalOrientation:XSWZ:79200878
+                    signalType:
+                      type: Relationship
+                      object: urn:ngsi-ld:Signal:signalType:OIXR:27955866
+                    track:
+                      type: Relationship
+                      object: urn:ngsi-ld:Signal:track:SBLI:67422940
+                    '@context':
+                    - https://raw.githubusercontent.com/smart-data-models/dataModel.ERA/master/context.jsonld
+components:
+  schemas:
+    Signal:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/Signal/model.yaml#/Signal

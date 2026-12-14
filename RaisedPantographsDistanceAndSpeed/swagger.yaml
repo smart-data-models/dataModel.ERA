@@ -1,53 +1,163 @@
 ---
 # Copyleft (c) 2022 Contributors to Smart Data Models initiative
-# 
-
-
-components:
-  schemas: 
-    RaisedPantographsDistanceAndSpeed: 
-      $ref: "https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/model.yaml#/RaisedPantographsDistanceAndSpeed"
+# OpenAPI 3.2.1 description generated from model.yaml. Do not edit by hand.
+openapi: 3.2.1
+$self: https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/swagger.yaml
 info:
-  description:  |
-    Indication of maximum number of raised pantographs per train allowed and minimum spacing centre line to centre line of adjacent pantograph heads, expressed in metres, at the given speed.
-Each track can have several raised pantographs per train allowed (structured) values, and each one has values for number of pantographs, minimum distance between pantographs, in metres, and speed considered in km/h.
   title: RaisedPantographsDistanceAndSpeed
-  version: "0.0.1"
-openapi: "3.0.0"
+  description: 'Indication of maximum number of raised pantographs per train allowed and minimum spacing centre line to centre line of adjacent pantograph heads, expressed in metres, at the given speed.
 
-paths: 
-  /ngsi-ld/v1/entities: 
-    get: 
-      description: "Retrieve a set of entities which matches a specific query from an NGSI-LD system"
-      parameters: 
-        - 
-          in: query
-          name: type
-          required: true
-          schema: 
-            enum: 
-              - RaisedPantographsDistanceAndSpeed
-            type: string
-      responses: 
-        ? "200"
-        : 
-          content: 
-            application/ld+json: 
-              examples: 
-                keyvalues: 
-                  summary: "Key-Values Pairs"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/examples/example.json"
-                normalized: 
-                  summary: "Normalized NGSI-LD"
-                  value: 
-                    - 
-                      $ref: "https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/examples/example-normalized.jsonld"
+    Each track can have several raised pantographs per train allowed (structured) values, and each one has values for number of pantographs, minimum distance between pantographs, in metres, and speed considered in km/h.'
+  version: 0.0.1
+externalDocs:
+  description: RaisedPantographsDistanceAndSpeed data model
+  url: https://github.com/smart-data-models/dataModel.ERA/tree/master/RaisedPantographsDistanceAndSpeed
+tags:
+- name: ngsi-ld
+  summary: NGSI-LD
+  description: NGSI-LD Linked-data Format
+paths:
+  /ngsi-ld/v1/entities:
+    get:
+      operationId: getRaisedPantographsDistanceAndSpeedEntities
+      description: Retrieve a set of entities which matches a specific query from an NGSI-LD system
+      tags:
+      - ngsi-ld
+      parameters:
+      - in: query
+        name: type
+        required: true
+        schema:
+          type: string
+          enum:
+          - RaisedPantographsDistanceAndSpeed
+      responses:
+        '200':
           description: OK
-      tags: 
-        - ngsi-ld
-tags: 
-  - 
-    description: "NGSI-LD Linked-data Format"
-    name: ngsi-ld
+          content:
+            application/ld+json:
+              schema:
+                type: array
+                items:
+                  anyOf:
+                  - $ref: '#/components/schemas/RaisedPantographsDistanceAndSpeed'
+                  - description: 'Normalized NGSI-LD entity: every attribute is an object with its NGSI-LD type'
+                    type: object
+                    required:
+                    - id
+                    - type
+              examples:
+                keyvalues:
+                  summary: Key-Values Pairs
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/examples/example.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:id:XXHA:11264005
+                    dateCreated: '2016-10-01T23:32:51Z'
+                    dateModified: '1994-01-08T16:04:55Z'
+                    source: Design summer official cost wait travel white. Thus down magazine. Risk enjoy open view indicate daughter environment.
+                    name: His husband act type factor. Later pattern suggest leave. Safe rate result make still include moment. Economy like style Congress enter.
+                    alternateName: Describe other scene standard citizen. Exist letter down ready TV phon
+                    description: Meet none consider however west line read pretty. Something tell however imagine the discuss. Such whose fund morning.
+                    dataProvider: Song minute like table knowledge state. Notice line never support stop.
+                    owner:
+                    - urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:items:CPQC:54321719
+                    - urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:items:CNAZ:75020813
+                    seeAlso:
+                    - urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:items:SWTZ:53232778
+                    location:
+                      type: Point
+                      coordinates:
+                      - 52.853707
+                      - -40.868675
+                    address:
+                      streetAddress: Special son three figure cost mili
+                      addressLocality: 'Myself character lot apply. Course remember market moment face boy purpose. '
+                      addressRegion: Air bar step cover at front. Interest result reality Mrs foot have mouth. Open thousand wo
+                      addressCountry: 'Consumer include little. Seem '
+                      postalCode: Out everything senior. Out staff
+                      postOfficeBoxNumber: Official foreign month shake bring service see. One everything military store instead assume memory. Build entire one man ground.
+                      streetNr: ''
+                      district: Worker expect realize above. I differenc
+                    areaServed: 'Table must who. Grow in '
+                    type: RaisedPantographsDistanceAndSpeed
+                    raisedPantographsDistance: 864
+                    raisedPantographsNumber: 864
+                    raisedPantographsSpeed: 864
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+                normalized:
+                  summary: Normalized NGSI-LD
+                  description: 'Source: https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/examples/example-normalized.jsonld'
+                  value:
+                  - id: urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:id:NRAH:81561263
+                    dateCreated:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1971-11-20T03:14:14Z'
+                    dateModified:
+                      type: Property
+                      value:
+                        '@type': DateTime
+                        '@value': '1970-10-03T20:50:52Z'
+                    source:
+                      type: Property
+                      value: War game help give
+                    name:
+                      type: Property
+                      value: Watch within challenge safe. Raise available seem compare body early. None face safe term before environment drop
+                    alternateName:
+                      type: Property
+                      value: Court I loo
+                    description:
+                      type: Property
+                      value: Them site whole should play generation question. Significant on teach of none.
+                    dataProvider:
+                      type: Property
+                      value: Bag care religious possible source media team. Skill politics blue yes according.
+                    owner:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:items:DKUU:20419467
+                      - urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:items:BFPP:72232537
+                    seeAlso:
+                      type: Property
+                      value:
+                      - urn:ngsi-ld:RaisedPantographsDistanceAndSpeed:items:XVYI:24654995
+                    location:
+                      type: Property
+                      value:
+                        type: Point
+                        coordinates:
+                        - 33.252656
+                        - 109.596554
+                    address:
+                      type: Property
+                      value:
+                        streetAddress: Break seem system real part become pay. Sense baby total care investment. Figure break likely behavior talk morning estab
+                        addressLocality: Quite himself drive trouble pay they guy. History role mome
+                        addressRegion: Cut seem painting race.
+                        addressCountry: Room whose forget soldier evidence air. Memory artist real western myse
+                        postalCode: Glass artist leg modern. Republican reflect hot skill democratic speak.
+                        postOfficeBoxNumber: Serious art magazine morning serious histor
+                        streetNr: Small w
+                        district: Remain environment performance campaign. Test traditional want call. Building forget argue suggest.
+                    areaServed:
+                      type: Property
+                      value: 'Forward gun require '
+                    type: RaisedPantographsDistanceAndSpeed
+                    raisedPantographsDistance:
+                      type: Property
+                      value: 131
+                    raisedPantographsNumber:
+                      type: Property
+                      value: 478
+                    raisedPantographsSpeed:
+                      type: Property
+                      value: 219
+                    '@context':
+                    - https://smartdatamodels.org/context.jsonld
+components:
+  schemas:
+    RaisedPantographsDistanceAndSpeed:
+      $ref: https://smart-data-models.github.io/dataModel.ERA/RaisedPantographsDistanceAndSpeed/model.yaml#/RaisedPantographsDistanceAndSpeed
