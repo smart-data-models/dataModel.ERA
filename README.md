@@ -113,3 +113,9 @@ Definition RSM: Apparatus by means of which a conventional visual or acoustic in
 
 ### Contribution
 You can raise an [issue](https://github.com/smart-data-models/dataModel.ERA/issues) or submit your [PR](https://github.com/smart-data-models/dataModel.ERA/pulls) on existing data models
+
+### Stay up to date
+
+Get the latest updates on the data models on [smartdatamodels.org](https://smartdatamodels.org).
+
+Subscribe to the [newsletter](https://smartdatamodels.org/index.php/subscriptions-page/) to receive the updates by email.
